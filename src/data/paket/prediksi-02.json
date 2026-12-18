@@ -1,0 +1,3607 @@
+{
+ "id": "prediksi-02",
+ "jumlahSoal": 110,
+ "durasiMenit": 100,
+ "rincian": {
+  "TWK": 30,
+  "TIU": 35,
+  "TKP": 45
+ },
+ "soal": [
+  {
+   "id": "prediksi-02-001",
+   "nomor": 1,
+   "kategori": "TWK",
+   "pertanyaan": "Pengakuan terhadap keberagaman agama dan keyakinan di negara Indonesia merupakan perwujudan dari semangat nasionalisme dalam mempersatukan keberagaman nasional. Semangat ini dilandasi bahwa ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Agama adalah nilai positif bagi warga negara"
+    },
+    {
+     "kode": "B",
+     "teks": "Agama dan kepercayaan adalah sama"
+    },
+    {
+     "kode": "C",
+     "teks": "Warga negara yang beragama adalah bentuk keberagaman"
+    },
+    {
+     "kode": "D",
+     "teks": "Agama merupakan karakter masyarakat Indonesia"
+    },
+    {
+     "kode": "E",
+     "teks": "Agama merupakan identitas terhadap Tuhan yang perlu dijamin"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "1. Pengakuan terhadap keberagaman agama yang dimiliki oleh Indonesia dan dituangkan dalam dasar negara merupakan perwujudan keberagaman yang diakui bahwa agama merupakan nilai positif bagi warga negara yang harus dijamin.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-002",
+   "nomor": 2,
+   "kategori": "TWK",
+   "pertanyaan": "Berikut ini contoh perilaku nasionalisme yang hadir dalam kehidupan bernegara tercermin pada, kecuali ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menaati peraturan yang sudah ditetapkan"
+    },
+    {
+     "kode": "B",
+     "teks": "Taat terhadap hukum yang berlaku"
+    },
+    {
+     "kode": "C",
+     "teks": "Menghormati putusan peradilan"
+    },
+    {
+     "kode": "D",
+     "teks": "Menggunakan produk dalam negeri"
+    },
+    {
+     "kode": "E",
+     "teks": "Ikut serta dalam upaya pembelaan negara"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "2. Menggunakan produk dalam negeri merupakan bentuk perilaku cinta tanah air yang diwujudkan atas dasar nasionalisme. Keberlakuannya pada kehidupan sosial masyarakat, bukan peran warga negara dalam melakukan kegiatan bernegara.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-003",
+   "nomor": 3,
+   "kategori": "TWK",
+   "pertanyaan": "Tujuan perwujudan sikap dan perilaku yang mencerminkan nasionalisme adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menghilangkan tuntutan berlebih warga negara"
+    },
+    {
+     "kode": "B",
+     "teks": "Menjamin kewajiban dan hak warga negara"
+    },
+    {
+     "kode": "C",
+     "teks": "Mencapai kesadaran hukum"
+    },
+    {
+     "kode": "D",
+     "teks": "Mewujudkan sikap skeptis terhadap pemerintahan"
+    },
+    {
+     "kode": "E",
+     "teks": "Terciptanya masyarakat yang memegang teguh budaya secara berlebihan"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "3. Sikap nasionalisme mampu menghilangkan tuntutan berlebih warga negara. Hal ini disebabkan kesadaran akan rasa persatuan dan kesatuan serta menyadarkan bahwa hak dan kewajiban warga negara sama di mata negara.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-004",
+   "nomor": 4,
+   "kategori": "TWK",
+   "pertanyaan": "Keterampilan kewarganegaraan diperlukan dalam memahami karakter dan identitas negara Indonesia. Apalagi persamaan rasa senasib yang pernah dialami mampu membangkitkan nasionalisme untuk menjaga keutuhan NKRI. Indikator yang menandai kecakapan kewarganegaraan dalam perwujudan nasionalisme adalah  ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mampu membedakan suku dan\nbudaya bangsa"
+    },
+    {
+     "kode": "B",
+     "teks": "Berpegang teguh pada ideologi Pancasila"
+    },
+    {
+     "kode": "C",
+     "teks": "Keterikatan terhadap adat istiadat daerah asal tidak boleh terlepas"
+    },
+    {
+     "kode": "D",
+     "teks": "Mementingkan  golongan dibandingkan kepentingan umum"
+    },
+    {
+     "kode": "E",
+     "teks": "Melakukan voting pada setiap penyelesaian permasalahan"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "4. Bentuk nasionalisme yang tercermin pada setiap individu sebagai kecakapan kewarganegaraan terlihat saat seseorang mampu berpegang teguh pada nilai-nilai yang terkandung dalam Pancasila.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-02-005",
+   "nomor": 5,
+   "kategori": "TWK",
+   "pertanyaan": "Kesadaran akan nasionalisme terkadang membelenggu dan menghambat rakyat dan pemerintahan sendiri. Hal ini bisa terjadi ketika ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Nasionalisme dipahami secara mendalam sebagai sebuah ideologi"
+    },
+    {
+     "kode": "B",
+     "teks": "Kedudukan nasionalisme semata-mata tidak hanya ideologi"
+    },
+    {
+     "kode": "C",
+     "teks": "Sifat universalitas tetap dipegang teguh"
+    },
+    {
+     "kode": "D",
+     "teks": "Nasionalisme dijadikan sebagai semangat dan semboyan bangsa"
+    },
+    {
+     "kode": "E",
+     "teks": "Jiwa nasionalisme didasarkan pada ideologi bangsa"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "5. Hambatan yang bisa menjadi serius ketika memahami nasionalisme adalah nasionalisme dipahami sebagai sebuah ideologi, bukan sebagai semangat, pola perilaku, dan cara pandang terhadap negeri atau bangsa. Jika demikian, akan timbul sikap kapitalis bahkan cenderung individualistis.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-006",
+   "nomor": 6,
+   "kategori": "TWK",
+   "pertanyaan": "Perasaan berlebihan terhadap bangsanya sendiri dan memandang rendah bangsa lain dikenal dengan ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Komunisme"
+    },
+    {
+     "kode": "B",
+     "teks": "Teritorialisme"
+    },
+    {
+     "kode": "C",
+     "teks": "Chauvinisme"
+    },
+    {
+     "kode": "D",
+     "teks": "Patriotisme"
+    },
+    {
+     "kode": "E",
+     "teks": "Kapitalisme"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "6. Chauvinisme adalah bentuk dari rasa cinta tanah air, fanastime, bangga, dan loyalitas yang tinggi serta memandang rendah bangsa lain.\n\nJawaban: C"
+  },
+  {
+   "id": "prediksi-02-007",
+   "nomor": 7,
+   "kategori": "TWK",
+   "pertanyaan": "Salah satu strategi jangka panjang KPK dalam membangun integritas nasional adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meningkatkan partisipasi masyarakat dalam proses kebijakan pemerintah"
+    },
+    {
+     "kode": "B",
+     "teks": "Memberikan motivasi kepada pemimpin untuk bekerja secara efisien"
+    },
+    {
+     "kode": "C",
+     "teks": "Membangun infrastruktur untuk membantu kinerja aparatur secara efisien"
+    },
+    {
+     "kode": "D",
+     "teks": "Membangun dan mendidik masyarakat tentang bahaya korupsi"
+    },
+    {
+     "kode": "E",
+     "teks": "Menindak segala bentuk tindak pidana korupsi"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "7. Strategi jangka panjang KPK dalam membangun integritas adalah untuk membangun dan mendidik masyarakat tentang bahaya korupsi.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-008",
+   "nomor": 8,
+   "kategori": "TWK",
+   "pertanyaan": "ICW sebagai lembaga swadaya masyarakat merupakan organisasi antikorupsi yang memiliki prinsip, kecuali ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Independen"
+    },
+    {
+     "kode": "B",
+     "teks": "Akuntabilitas"
+    },
+    {
+     "kode": "C",
+     "teks": "Integritas"
+    },
+    {
+     "kode": "D",
+     "teks": "Subjektivitas"
+    },
+    {
+     "kode": "E",
+     "teks": "Profesionalitas"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "8. Yang bukan prinsip ICW sebagai lembaga swadaya masyarakat adalah subjektivitas.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-009",
+   "nomor": 9,
+   "kategori": "TWK",
+   "pertanyaan": "Pendidikan sebagai salah satu elemen dalam masyarakat yang bermuatan positif mampu memberikan pengaruh untuk membangun sikap kejujuran. Berikut ini perilaku yang mencerminkan ketidakjujuran adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Budaya membuang sampah tidak pada tempatnya"
+    },
+    {
+     "kode": "B",
+     "teks": "Budaya mencontek"
+    },
+    {
+     "kode": "C",
+     "teks": "Budaya membuat kantin kejujuran"
+    },
+    {
+     "kode": "D",
+     "teks": "Budaya saling percaya antarsesama warga sekolah"
+    },
+    {
+     "kode": "E",
+     "teks": "Budaya tidak percaya pada guru dan kepala sekolah"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "9. Budaya mencontek merupakan budaya yang melanggar aspek kejujuran sehingga harus segera disingkirkan.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-02-010",
+   "nomor": 10,
+   "kategori": "TWK",
+   "pertanyaan": "Hal yang paling sulit untuk menjadi manusia yang berintegritas adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Perilaku jujur"
+    },
+    {
+     "kode": "B",
+     "teks": "Tanggung jawab"
+    },
+    {
+     "kode": "C",
+     "teks": "Disiplin"
+    },
+    {
+     "kode": "D",
+     "teks": "Konsistensi"
+    },
+    {
+     "kode": "E",
+     "teks": "Percaya terhadap orang lain"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "10. Kesulitan dalam tahapan membentuk manusia integritas adalah konsistensi.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-011",
+   "nomor": 11,
+   "kategori": "TWK",
+   "pertanyaan": "Pembagian kekuasaan lembaga tinggi negara terbagi menjadi lembaga eksekutif, legislatif, dan yudikatif. Ketiga lembaga tersebut memiliki integritas masing-masing yang dipersatukan dengan ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Hukum"
+    },
+    {
+     "kode": "B",
+     "teks": "Pancasila"
+    },
+    {
+     "kode": "C",
+     "teks": "Karakter"
+    },
+    {
+     "kode": "D",
+     "teks": "UUD 1945"
+    },
+    {
+     "kode": "E",
+     "teks": "NKRI"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "11. Pembagian kekuasaan antarlembaga negara memiliki integritas masing-masing yang dipersatukan dengan nilai-nilai dalam Pancasila karena Pancasila sebagai dasar negara, pandangan hidup, sekaligus falsafah bangsa.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-02-012",
+   "nomor": 12,
+   "kategori": "TWK",
+   "pertanyaan": "Hierarki tata urutan peraturan perundang-undangan yang dimulai dari UUD 1945 sampai pada peraturan desa atau peraturan dusun merupakan bentuk integritas pada ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Asas kepastian hukum"
+    },
+    {
+     "kode": "B",
+     "teks": "Asas tertib penyelenggara negara"
+    },
+    {
+     "kode": "C",
+     "teks": "Asas akuntabilitas"
+    },
+    {
+     "kode": "D",
+     "teks": "Asas keterbukaan"
+    },
+    {
+     "kode": "E",
+     "teks": "Asas efisiensi"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "12. Hierarki tata urutan perundang-undangan yang disusun secara sistematis dan tidak bertentangan antara aturan hukum di atasnya merupakan bentuk integritas penyelenggaraan negara sebagai asas kepastian hukum.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-013",
+   "nomor": 13,
+   "kategori": "TWK",
+   "pertanyaan": "Selain rasa cinta terhadap bangsa, upaya bela negara harus berdasarkan rasa kesetiaan. Berikut ini bentuk kesetiaan terhadap bangsa dan negara nampak pada ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengikuti upacara kemerdekaan"
+    },
+    {
+     "kode": "B",
+     "teks": "Skeptis pada perubahan zaman agar budaya tidak tergerus"
+    },
+    {
+     "kode": "C",
+     "teks": "Membiarkan pengaruh asing yang mengancam ideologi"
+    },
+    {
+     "kode": "D",
+     "teks": "Mengembangkan budaya-budaya\nasing yang lebih baik"
+    },
+    {
+     "kode": "E",
+     "teks": "Lebih memilih kualitas produk luar negeri dibandingkan mencoba produk dalam negeri"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "13. Dalam kegiatan upacara kemerdekaan, rasa cinta terhadap bangsa akan tumbuh dan terjaga. Selain itu, kesetiaan terhadap bangsa juga ikut berperan karena upacara kemerdekaan menampilkan segala bentuk perjuangan rakyat Indonesia dalam memperjuangkan kemerdekaan agar negara tidak dijajah kembali.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-014",
+   "nomor": 14,
+   "kategori": "TWK",
+   "pertanyaan": "S e m a n g a t  p a t r i o t i s m e  p e j u a n g kemerdekaan harus tetap ditumbuhkan ke dalam generasi muda dengan cara ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Berziarah ke makam pahlawan"
+    },
+    {
+     "kode": "B",
+     "teks": "Khidmat dalam mengikuti upacara bendera"
+    },
+    {
+     "kode": "C",
+     "teks": "Mengisi kemerdekaan dengan ikut serta dalam pembangunan nasional"
+    },
+    {
+     "kode": "D",
+     "teks": "Merayakan hari kemerdekaan dengan meriah"
+    },
+    {
+     "kode": "E",
+     "teks": "Bersuka cita dalam menikmati kemerdekaan Indonesia"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "14. Semangat patriotisme pejuang harus tetap tumbuh bagi generasi muda, yaitu meng isi kemerdekaan dengan ikut serta dalam pem-bangunan nasional sesuai kemampuan atau latar belakang warga negara.\n\nJawaban: C"
+  },
+  {
+   "id": "prediksi-02-015",
+   "nomor": 15,
+   "kategori": "TWK",
+   "pertanyaan": "Hasil akhir yang hendak dicapai dalam upaya bela negara sistem pertahanan utama negara demi mempertahankan keamanan dan pertahanan adalah....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Kuatnya seluruh musuh di wilayah NKRI"
+    },
+    {
+     "kode": "B",
+     "teks": "Hancurnya seluruh peralatan yang dimiliki oleh musuh"
+    },
+    {
+     "kode": "C",
+     "teks": "Musnahnya sumber kekuatan musuh"
+    },
+    {
+     "kode": "D",
+     "teks": "Hancurnya musuh di seluruh wilayah kesatuan Republik Indonesia"
+    },
+    {
+     "kode": "E",
+     "teks": "Mundur dan keluarnya musuh di wilayah kesatuan Republik Indonesia"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "15. Hasil akhir yang ingin dicapai dari sistem pertahanan dan keamanan utama adalah hancurnya musuh dari seluruh wilayah NKRI sehingga tidak ada lagi serangan dan ancaman terhadap negara kesatuan.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-016",
+   "nomor": 16,
+   "kategori": "TWK",
+   "pertanyaan": "Perilaku bela negara dalam lingkungan masyarakat dapat dicontohkan dengan perilaku ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Ikut membuat pos ronda"
+    },
+    {
+     "kode": "B",
+     "teks": "Melakukan kebersihan lingkungan setiap hari"
+    },
+    {
+     "kode": "C",
+     "teks": "Ikut serta dalam musyawarah desa"
+    },
+    {
+     "kode": "D",
+     "teks": "Mengikuti dan melaksanakan kegiatan siskamling"
+    },
+    {
+     "kode": "E",
+     "teks": "Merencanakan pembangunan tempat ibadah di lingkungan masyarakat"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "16. Bentuk pelaksanaan kegiatan bela negara di lingkungan masyarakat nampak pada perilaku pelaksanaan kegiatan siskamling. Karena kegiatan ini mengupayakan penjagaan terhadap keamanan dan ketertiban di kawasan kampung atau desa.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-017",
+   "nomor": 17,
+   "kategori": "TWK",
+   "pertanyaan": "Salah satu alat negara yang mempunyai tugas menjaga keamanan dan ketertiban masyarakat adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "TNI"
+    },
+    {
+     "kode": "B",
+     "teks": "Polri"
+    },
+    {
+     "kode": "C",
+     "teks": "Jaksa"
+    },
+    {
+     "kode": "D",
+     "teks": "Hakim"
+    },
+    {
+     "kode": "E",
+     "teks": "Panitera"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "17. Polri mengemban tugas untuk menjaga keamanan dan ketertiban masyarakat demi mempertahankan kedaulatan negara.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-02-018",
+   "nomor": 18,
+   "kategori": "TWK",
+   "pertanyaan": "Berikut ini merupakan salah satu kejahatan yang dikategorikan transnasional, kecuali ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Penjarahan SDA yang dilakukan oleh perusahan transnasional"
+    },
+    {
+     "kode": "B",
+     "teks": "Maraknya tabloid luar negeri yang beredar dan berkonten pornografi"
+    },
+    {
+     "kode": "C",
+     "teks": "Aksi terorisme berlatar belakang ISIS"
+    },
+    {
+     "kode": "D",
+     "teks": "Adanya berbagai macam budaya asing yang masuk"
+    },
+    {
+     "kode": "E",
+     "teks": "Banyaknya kasus korupsi di lembaga legislatif"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "18. Kejahatan transnasional merupakan kejahatan yang terorganisasi di area perbatasan negara dan melibatkan kelompok atau jaringan tertentu yang mengancam berbagai aspek dan bidang di dalam negara. Pernyataan yang tidak termasuk dalam kejahatan transnasional adalah kasus korupsi lembaga legislatif.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-02-019",
+   "nomor": 19,
+   "kategori": "TWK",
+   "pertanyaan": "Peristiwa tawuran pelajar merupakan contoh pelanggaran serius dan mengancam ketertiban masyarakat yang disebabkan oleh ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Kesadaran terhadap keberagaman tinggi"
+    },
+    {
+     "kode": "B",
+     "teks": "Lemahnya pemahaman terhadap bela negara"
+    },
+    {
+     "kode": "C",
+     "teks": "Rendahnya rasa cinta tanah air"
+    },
+    {
+     "kode": "D",
+     "teks": "Tingginya sikap individualistik kelompok atau perorangan"
+    },
+    {
+     "kode": "E",
+     "teks": "Memudarnya nilai dan norma dalam pergaulan"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "19. Penyebab utama dalam aksi tawuran pelajar disebabkan oleh memudarnya nilai dan norma dalam pergaulan. Maksudnya adalah cara bergaul yang baik sesuai nilai dan norma tidak dilaksanakan dalam menyikapi perbedaan dan permasalahan dalam kehidupan sehari-hari.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-02-020",
+   "nomor": 20,
+   "kategori": "TWK",
+   "pertanyaan": "Empat pilar dalam paradigma pembanguan sumber daya manusia diimplementasikan khususnya pada aspek ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Karakter"
+    },
+    {
+     "kode": "B",
+     "teks": "Peran"
+    },
+    {
+     "kode": "C",
+     "teks": "Kewajiban"
+    },
+    {
+     "kode": "D",
+     "teks": "Hak"
+    },
+    {
+     "kode": "E",
+     "teks": "Sebab akibat"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "20. Tujuan implementasi empat pilar kebangsaan adalah perwujudan dari masyarakat Indonesia yang memiliki karakter Pancasila, taat terhadap UUD 1945, serta memiliki jiwa bhinneka tunggal ika untuk mewujudkan dan menjaga negara kesatuan republik Indonesia.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-021",
+   "nomor": 21,
+   "kategori": "TWK",
+   "pertanyaan": "Salah satu sisi edukatif dari hubungan empat pilar kebangsaan dalam mewujudkan karakter warga negara adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memasyarakatkan nilai Pancasila"
+    },
+    {
+     "kode": "B",
+     "teks": "Melestarikan kebudayaan nasional"
+    },
+    {
+     "kode": "C",
+     "teks": "Mewujudkan manusia tertib hukum"
+    },
+    {
+     "kode": "D",
+     "teks": "Perwujudan sikap Pancasila"
+    },
+    {
+     "kode": "E",
+     "teks": "Wadah pemersatu bangsa"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "21. Sisi edukatif dari implementasi hubungan empat pilar kebangsaan adalah memasyarakatkan nilai-nilai Pancasila. Hal ini dipengaruhi oleh kedekatan nilai-nilai Pancasila yang diutarakan kembali dan dipelajari oleh seluruh masyarakat Indonesia.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-022",
+   "nomor": 22,
+   "kategori": "TWK",
+   "pertanyaan": "Berikut ini adalah peraturan perundang-undangan sesuai UU No. 12 Tahun 2011 kecuali ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "UUD Tahun 1945"
+    },
+    {
+     "kode": "B",
+     "teks": "Ketetapan Majelis Permusyawaratan Rakyat"
+    },
+    {
+     "kode": "C",
+     "teks": "Undang-undang"
+    },
+    {
+     "kode": "D",
+     "teks": "Peraturan Pemerintah"
+    },
+    {
+     "kode": "E",
+     "teks": "Peraturan Menteri"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "22. Berdasarkan UU No. 12 Tahun 2011, jenis dan hierarki peraturan perundang-undangan terdiri atas:\na. UUD Tahun 1945\nb. Ketetapan MPR\nc. Undang-undang/Peraturan Pemerintah Pengganti Undang-undang\nd. Peraturan Pemerintah\ne. Peraturan Presiden\nf. Peraturan Daerah Provinsi g. Peraturan Daerah Kabupaten/Kota Jadi, yang bukan peraturan perundang-undangan adalah Peraturan Menteri.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-02-023",
+   "nomor": 23,
+   "kategori": "TWK",
+   "pertanyaan": "Bhinneka tunggal ika adalah semboyan nasional yang memiliki arti ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Berbeda-beda tetap satu jua"
+    },
+    {
+     "kode": "B",
+     "teks": "Persatuan adalah jalan utama"
+    },
+    {
+     "kode": "C",
+     "teks": "Kesatuan dan persatuan adalah tujuan bersama"
+    },
+    {
+     "kode": "D",
+     "teks": "Keberagaman dapat mempersatukan"
+    },
+    {
+     "kode": "E",
+     "teks": "Kekuatan bersama dengan persatuan"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "23. Bhinneka tunggal ika memiliki arti bahwa berbeda-beda tetap satu jua.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-024",
+   "nomor": 24,
+   "kategori": "TWK",
+   "pertanyaan": "Sumber tertib hukum nasional Indonesia dapat diambil dari, kecuali....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "UUD 1945"
+    },
+    {
+     "kode": "B",
+     "teks": "TAP MPR"
+    },
+    {
+     "kode": "C",
+     "teks": "Perppu"
+    },
+    {
+     "kode": "D",
+     "teks": "UU"
+    },
+    {
+     "kode": "E",
+     "teks": "PK (Peninjauan Kembali)"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "24. PK merupakan salah satu upaya hukum dalam sistem peradilan Indonesia.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-02-025",
+   "nomor": 25,
+   "kategori": "TWK",
+   "pertanyaan": "Perhatikan nilai-nilai Pancasila berikut ini!\n1.\nNilai formal\n2.\nNilai materiil\n3.\nNilai objektif\n4.\nNilai vital\n5.\nNilai kerohanian\nNilai yang terkandung dalam Pancasila sebagai pilar kebangsaan menurut Notonegoro adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "1 dan 2"
+    },
+    {
+     "kode": "B",
+     "teks": "3 dan 4"
+    },
+    {
+     "kode": "C",
+     "teks": "1 dan 5"
+    },
+    {
+     "kode": "D",
+     "teks": "2 dan 4"
+    },
+    {
+     "kode": "E",
+     "teks": "3 dan 5"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "25. Menurut Notonegoro, nilai yang terkandung dalam Pancasila adalah:\n• Nilai materiil (2)\n• Nilai vital (4)\n• Nilai kerohanian (5)\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-026",
+   "nomor": 26,
+   "kategori": "TWK",
+   "pertanyaan": "Kasus yang menimpa seseorang dengan status kewarganegaraan ganda (bipatride) terjadi ketika ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Berasal dari negara yang menganut ius soli dan melahirkan di negara yang menganut ius sanguinis"
+    },
+    {
+     "kode": "B",
+     "teks": "Berasal dari negara yang menganut ius sanguinis dan melahirkan di negara yang menganut ius soli"
+    },
+    {
+     "kode": "C",
+     "teks": "Lahir di negara yang menganut ius sanguinis bertempat tinggal dan melahirkan di negara yang menganut ius sanguinis"
+    },
+    {
+     "kode": "D",
+     "teks": "Lahir di negara yang menganut ius soli bertempat tinggal dan melahirkan di negara yang menganut ius soli"
+    },
+    {
+     "kode": "E",
+     "teks": "Berstatus tidak memiliki kewarga-negaraan dan melahirkan serta bertempat tinggal di negara yang menganut ius soli"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "26. Bipatride adalah kasus status kewarga-negaraan ganda. Hal ini disebabkan oleh seseorang yang berasal dari negara yang menganut ius sanguinis, tetapi melahirkan di negara yang menganut ius soli.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-02-027",
+   "nomor": 27,
+   "kategori": "TWK",
+   "pertanyaan": "Nasionalisme berasal dari bahasa Latin, yaitu nation yang berarti dilahirkan atau sering disebut sebuah bangsa yang dipersatukan akibat kelahiran. Nasionalisme dalam ruang dan waktu dapat memiliki perubahan hakikat karena ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Dipengaruhi oleh sejarah bangsa"
+    },
+    {
+     "kode": "B",
+     "teks": "Disesuaikan dengan penafsiran ideologi"
+    },
+    {
+     "kode": "C",
+     "teks": "Disesuaikan dengan hukum nasional yang berlaku"
+    },
+    {
+     "kode": "D",
+     "teks": "Adanya gejala sosiopolitik yang berkembang"
+    },
+    {
+     "kode": "E",
+     "teks": "Mengacu pada gagasan, ide, dan identitas suatu negara"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "27. Hakikat nasionalisme dapat mengalami perubahan makna dan hakikat yang dipengaruhi oleh penafsiran terhadap ideologi. Paradigma ruang dan waktu dalam suatu wilayah memengaruhi pencapaian terhadap suatu bangsa yang harus dipertahankan melalui jiwa dan sikap nasionalisme yang sudah disesuaikan berdasarkan tafsiran ideologi negara.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-02-028",
+   "nomor": 28,
+   "kategori": "TWK",
+   "pertanyaan": "Sikap keteguhan hati dalam memperjuangkan kepentingan nasional dikenal sebagai ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Nasionalisme"
+    },
+    {
+     "kode": "B",
+     "teks": "Keamanan nasional"
+    },
+    {
+     "kode": "C",
+     "teks": "Cinta tanah air"
+    },
+    {
+     "kode": "D",
+     "teks": "Kekuatan nasional"
+    },
+    {
+     "kode": "E",
+     "teks": "Ketahanan nasional"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "28. Sikap keteguhan hati dalam upaya memperjuangkan kepentingan nasional merupakan pengertian dari ketahanan nasional.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-02-029",
+   "nomor": 29,
+   "kategori": "TWK",
+   "pertanyaan": "Pola pikir dan cara pandang bangsa Indonesia terhadap jati diri dan lingkungannya yang didasarkan pada Pancasila dan UUD 1945 merupakan bentuk pengukuhan dan apresiasi terhadap negara yang berdaulat demi sikap nasionalisme yang mengalir dalam setiap perilaku dalam bernegara dan berbangsa. Kemampuan ini dikenal sebagai ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Nasional"
+    },
+    {
+     "kode": "B",
+     "teks": "Wawasan"
+    },
+    {
+     "kode": "C",
+     "teks": "Wawasan nasional"
+    },
+    {
+     "kode": "D",
+     "teks": "Wawasan nusantara"
+    },
+    {
+     "kode": "E",
+     "teks": "Ketahanan nasional"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "29. Wawasan nusantara adalah pola pikir dan cara pandang bangsa Indonesia terhadap kondisi yang ada di dalam wilayahnya sesuai dengan falsafah negara serta UUD 1945 sebagai cara untuk melestarikan dan menumbuhkembangkan nasionalisme.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-030",
+   "nomor": 30,
+   "kategori": "TWK",
+   "pertanyaan": "Dasar negara Indonesia dalam mengupayakan bela negara dilandasi dengan asas....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Kekeluargaan"
+    },
+    {
+     "kode": "B",
+     "teks": "Keadilan"
+    },
+    {
+     "kode": "C",
+     "teks": "Demokrasi"
+    },
+    {
+     "kode": "D",
+     "teks": "Monopoli"
+    },
+    {
+     "kode": "E",
+     "teks": "Kemakmuran"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "30. Bela negara yang diupayakan oleh negara Indonesia berasaskan Pancasila dan dilandaskan dengan asas demokrasi.\n\nJawaban: C"
+  },
+  {
+   "id": "prediksi-02-031",
+   "nomor": 31,
+   "kategori": "TIU",
+   "pertanyaan": "GUNDU : KELERENG = ... : ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Iterasi : Ulangan"
+    },
+    {
+     "kode": "B",
+     "teks": "Komputer : Teknologi"
+    },
+    {
+     "kode": "C",
+     "teks": "Angin : Udara"
+    },
+    {
+     "kode": "D",
+     "teks": "Laut : Ombak"
+    },
+    {
+     "kode": "E",
+     "teks": "Pertimbangan : Awalan"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "31. GUNDU sama dengan KELERENG. ITERASI sama dengan ULANGAN.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-032",
+   "nomor": 32,
+   "kategori": "TIU",
+   "pertanyaan": "MATA RANTAI : HUBUNGAN = ... : ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Sombong : Besar Kepala"
+    },
+    {
+     "kode": "B",
+     "teks": "Besar Mulut : Oleh-oleh"
+    },
+    {
+     "kode": "C",
+     "teks": "Kaki Tangan : Pemimpin"
+    },
+    {
+     "kode": "D",
+     "teks": "Main Mata : Melirik"
+    },
+    {
+     "kode": "E",
+     "teks": "Tinggi Hati : Ramah"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "32. Kiasan MATA RANTAI artinya sebuah HUBUNGAN. MAIN MATA berarti MELIRIK.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-033",
+   "nomor": 33,
+   "kategori": "TIU",
+   "pertanyaan": "ROMANTIKA : LIKA-LIKU = ... : ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Buldan : Perumahan"
+    },
+    {
+     "kode": "B",
+     "teks": "Melik : Ingin Memiliki"
+    },
+    {
+     "kode": "C",
+     "teks": "Polos : Garis"
+    },
+    {
+     "kode": "D",
+     "teks": "Markas : Tujuan"
+    },
+    {
+     "kode": "E",
+     "teks": "Laki-laki : Perempuan"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "33. ROMANTIKA adalah LIKA-LIKU. MELIK berarti INGIN MEMILIKI.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-02-034",
+   "nomor": 34,
+   "kategori": "TIU",
+   "pertanyaan": "RAWON : KELUAK = ... : ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Kopi : Pahit"
+    },
+    {
+     "kode": "B",
+     "teks": "Balado : Cabe"
+    },
+    {
+     "kode": "C",
+     "teks": "Opor : Ayam"
+    },
+    {
+     "kode": "D",
+     "teks": "Bakwan : Jagung"
+    },
+    {
+     "kode": "E",
+     "teks": "Pete : Jengkol"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "34. Dalam masakan RAWON, bahan yang menjadi ciri khas dan harus ada adalah KELUAK. Dalam masakan BALADO, bahan yang menjadi ciri khas dan harus ada adalah CABE.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-02-035",
+   "nomor": 35,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-035-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "35. 1.  Jika hari panas maka Ani memakai topi.\n2.  Ani tidak memakai topi atau ia memakai payung ekuivalen dengan Jika Ani tidak memakai topi maka ia memakai payung.\n• Menggunakan silogisme pada pernyataan 1 dan 2, diperoleh: Jika hari panas maka ia memakai payung.\nAni tidak memakai payung.\n• Menggunakan modus tollens maka:\nHari tidak panas.\n\nJawaban: B.",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-035-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-036",
+   "nomor": 36,
+   "kategori": "TIU",
+   "pertanyaan": "Dalam sebuah kelas, sebagian besar murid pandai berenang, sebagian besar juga pandai mendayung. Jadi ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Sebagian besar murid tidak pandai berenang dan tidak pandai mendayung."
+    },
+    {
+     "kode": "B",
+     "teks": "Sebagian besar murid pandai\nberenang saja."
+    },
+    {
+     "kode": "C",
+     "teks": "Sebagian tertentu dari murid-murid itu pandai berenang dan pandai mendayung."
+    },
+    {
+     "kode": "D",
+     "teks": "Sebagian besar murid pandai\nberenang dan pandai mendayung."
+    },
+    {
+     "kode": "E",
+     "teks": "Tidak dapat ditarik kesimpulan."
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "36. Dalam sebuah kelas, sebagian besar murid pandai berenang.\nSebagian besar juga pandai mendayung. Sebagian besar, berarti lebih dari 50%. Oleh karenanya, pasti ada yang beririsan di antara yang pandai berenang dan yang pandai mendayung.\nDiagram:\nSebagian besar\nSebagian besar\nmurid pandai\njuga pandai\nberenang.\nmendayung.\nYang diarsir: Sebagian tertentu dari murid-murid itu pandai berenang dan pandai mendayung.\nJadi, kesimpulan:\nSebagian tertentu dari murid-murid itu pandai berenang dan pandai mendayung.\n\nJawaban: C",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-036-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-037",
+   "nomor": 37,
+   "kategori": "TIU",
+   "pertanyaan": "Semua penonton konser memakai pita kertas. Ani adalah penonton konser. Jadi ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Ani memakai pita kertas."
+    },
+    {
+     "kode": "B",
+     "teks": "Ani tidak memakai pita kertas."
+    },
+    {
+     "kode": "C",
+     "teks": "Bukan Ani yang memakai pita kertas."
+    },
+    {
+     "kode": "D",
+     "teks": "Ani memakai bukan hanya pita kertas."
+    },
+    {
+     "kode": "E",
+     "teks": "Kecuali Ani, penonton memakai pita kertas."
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "37. Semua penonton konser memakai pita kertas.\nAni adalah penonton konser.\nKesimpulan: Ani memakai pita kertas.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-038",
+   "nomor": 38,
+   "kategori": "TIU",
+   "pertanyaan": "Bila melewati pasar atau lorong, harus berselimut atau berjaket. Anis melewati lorong. Jadi ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Anis memakai jaket."
+    },
+    {
+     "kode": "B",
+     "teks": "Anis memakai jaket dan berselimut."
+    },
+    {
+     "kode": "C",
+     "teks": "Anis memakai baju yang bukan jaket."
+    },
+    {
+     "kode": "D",
+     "teks": "Anis tidak memakai jaket atau selimut."
+    },
+    {
+     "kode": "E",
+     "teks": "Bukan jaket atau selimut yang dipakai Anis."
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "38. Bila melewati pasar atau lorong, harus berselimut atau berjaket.\nAnis melewati lorong.\n• Yang melewati pasar berselimut atau berjaket, tetapi tidak dua-duanya.\n• Yang melewati lorong berselimut atau berjaket, tetapi tidak dua-duanya. Berdasarkan pilihan, Anis memakai jaket.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-02-039",
+   "nomor": 39,
+   "kategori": "TIU",
+   "pertanyaan": "Enam pelajar diberi kesempatan mempresentasikan hasil penelitian mereka di hadapan dewan juri. Arjuna dan Efendi meneliti tentang Ilmu Pengetahuan Sosial (IPS). Betaria dan Putera meneliti bidang Bahasa, sedangkan Kevin dan Mega melakukan penelitian di bidang Ilmu Pengetahuan Alam (IPA). Jika setiap satu presentasi bidang Bahasa harus diselingi oleh dua presentasi IPA atau satu presentasi IPS, kemungkinan peserta yang tampil adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Betaria, Mega, Putera, Arjuna, Kevin, Efendi"
+    },
+    {
+     "kode": "B",
+     "teks": "Efendi, Putera, Mega, Arjuna, Betaria, Kevin"
+    },
+    {
+     "kode": "C",
+     "teks": "Kevin, Mega, Betaria, Arjuna, Efendi, Putera"
+    },
+    {
+     "kode": "D",
+     "teks": "Mega, Kevin, Betaria, Arjuna, Putera, Efendi"
+    },
+    {
+     "kode": "E",
+     "teks": "Mega, Betaria, Efendi, Kevin, Putera, Arjuna"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "39. Yang meneliti di bidang bahasa adalah Betaria dan Putera.\nA. Betaria, Mega, Putera, Arjuna, Kevin, Efendi\nSalah, karena hanya diselingi satu presentasi IPA (Mega).\nB. Efendi, Putera, Mega, Arjuna, Betaria, Kevin\nSalah, karena diselingi satu presentasi IPA (Mega) dan satu presentasi IPS (Arjuna).\nC. Kevin, Mega, Betaria, Arjuna, Efendi, Putera\nSalah, karena diselingi dua presentasi IPS (Arjuna dan Efendi).\nD. Mega, Kevin, Betaria, Arjuna, Putera, Efendi\nBenar, karena diselingi satu presentasi IPS (Arjuna)\nE. Mega, Betaria, Efendi, Kevin, Putera, Arjuna\nSalah, karena diselingi satu presentasi IPA (Kevin) dan satu presentasi IPS (Efendi).\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-02-040",
+   "nomor": 40,
+   "kategori": "TIU",
+   "pertanyaan": "Aria berlari secepat Coki. Dani jauh lebih cepat larinya daripada Coki dan Eki, sedangkan Aria berlari lebih lambat daripada Eki. Anto berlari jauh lebih cepat daripada Eki dan Dani. Orang yang kecepatan larinya berada pada urutan ketiga tercepat adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Anto"
+    },
+    {
+     "kode": "B",
+     "teks": "Aria"
+    },
+    {
+     "kode": "C",
+     "teks": "Dani"
+    },
+    {
+     "kode": "D",
+     "teks": "Coki"
+    },
+    {
+     "kode": "E",
+     "teks": "Eki"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "40. Perhatikan pernyataan berikut.\nAria = Coki\nDani >> Coki, Eki\nAria < Eki\nEki > Aria\nAnto >> Eki, Dani\nJadi, Anto > Dani > Eki > Coki = Aria\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-02-041",
+   "nomor": 41,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-041-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "41. Karena mahasiswa tersebut melamar di perusahaan telekomunikasi, ia tidak boleh melamar di perusahaan perminyakan (pernyataan 4), tapi ia boleh melamar di perusahaan penerbangan. (Jawaban B dan C salah). Dari pernyataan 3, jika melamar di Bank juga harus melamar ke Agen Travel. Jadi, ia boleh melamar di perusahaan telekomunikasi, bank, penerbangan, agen travel.\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-041-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-042",
+   "nomor": 42,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-042-1.png",
+    "soal/prediksi-02-042-2.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "42. Lebih tahan menggunakan simbol > dan lebih irit menggunakan simbol >>.\n1. Pernyataan 1\nH > N\nH >> N\n2. Pernyataan 2\nN > S\nN >> S\n3. Pernyataan 3\nS > T\nS >> J\n51\n4. Pernyataan 4\nT > J\nJ >> T\nJadi diperoleh:\n• Tingkat ketahanan: H > N > S > T > J\n• Tingkat keiritan: H >> N >> S >> J >> T\nJadi, tentang motor J adalah Paling tidak tahan dan kedua paling tidak irit.\n\nJawaban: A",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-042-1.png",
+    "soal/pembahasan-prediksi-02-042-2.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-043",
+   "nomor": 43,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-043-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "43. INGAT! Lakukan operasi perkalian dan pembagian dahulu.\n634 + 8 × 125 – 2.048 : 64\n= 634 + (8 × 125) – (2.048 : 64)\n= 634 + 1.000 – 32\n= 634 – 32 + 1.000\n= 602 + 1.000\n= 1.602\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-043-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-044",
+   "nomor": 44,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-044-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "44. Ingat:  (a2 – b2) = (a + b)(a – b)\n(180 : 9)2 – (120 – 101)2\n= 202 – 192\n= (20 – 19)(20 + 19)\n= 1 × 39\n= 39\n\nJawaban: E",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-044-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-045",
+   "nomor": 45,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-045-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "45. Diubah ke bentuk desimal:\n1\n•\n=\n0,5\n2\n• 0,65\n1\n•\n1\n=\n1,14\n7\n1\n•\n=\n0,125\n8\n•\n=\n37,5%\n0,375\nDiperoleh 0,125 < 0,375 < 0,5 < 0,65 < 1,14 Jadi, urutan dari yang terkecil:\n1\n1\n1\n; 37,5%;\n; 0,65; 1\n8\n2\n7\n\nJawaban: A",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-045-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-046",
+   "nomor": 46,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-046-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "46. 65% dari 1\n13 adalah:\n1\n65\n1\n×\n=\n×\n65%\n13\n100\n13\n5\n=\n100\n=\n0,05\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-046-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-047",
+   "nomor": 47,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-047-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "47.  Pola deret:\n+7   +7   +7   +11   +18   +25   +32 3   4   9   15   23   33   45   58   75   90 +6   +14   +22   +30   +8   +8   +8\n\nJawaban: A",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-047-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-048",
+   "nomor": 48,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-048-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "48. Pola deret:\n×2   ×2   ×2   ×2\n7   11  14  22   28   44   56   88   112 ×2   ×2   ×2\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-048-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-049",
+   "nomor": 49,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-049-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "49. Pola deret:\n× 2   × 2   × 2   × 2\n–3  –6  –8  –6  –12  –16  –12  –24  –32 × 2   × 2\n\nJawaban: C",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-049-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-050",
+   "nomor": 50,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-050-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "50. x\n= 55,4% dari 0,99\n= 55,4\n99\n×\n100\n100\n×\n= 55,4\n99\n10.000\n= 554\n×\n99\n100.000\ny\n= 9,9% dari 5,54\n= 9,9\n554\n×\n100\n100\n×\n= 9,9\n554\n10.000\n×\n= 99\n554\n100.000\nJadi, x = y\n\nJawaban: C",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-050-1.png",
+    "soal/pembahasan-prediksi-02-050-2.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-051",
+   "nomor": 51,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-051-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "51. INGAT: Untuk pembilang yang sama, semakin besar penyebut maka nilai pecahan semakin kecil.\nDiketahui:\nx = 1\n1\ndan y = 1\n1\n+\n+\n13\n14\n15\n16\n1\n1\n>\n13\n15\n1\n1\n>\n14\n16\nMaka :\n1\n1\n1\n1\n+\n>\n+\n13\n14\n15\n16\nJadi, x > y.\n\nJawaban: A",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-051-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-052",
+   "nomor": 52,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-052-1.png",
+    "soal/prediksi-02-052-2.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "52. Menggunakan aturan perkalian:\n= Jakarta-Semarang × Semarang-Madiun\n= 4 × 3\n= 12\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-052-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-053",
+   "nomor": 53,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-053-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "53. Pergi:\nCilacap-Jakarta = 6 cara\nJakarta-Makassar = 4 cara\nPulang:\nMakassar-Jakarta = 4 – 1 = 3 cara\nJakarta-Cilacap = 6 – 1 = 5 cara\nBanyak cara perjalanan Cilacap-Makassar pergi pulang dan tidak boleh menggunakan kendaraan yang sama:\n= pergi × pulang\n= 6 × 4 × 3 × 5 = 360 cara\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-053-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-054",
+   "nomor": 54,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-054-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "54. Menggunakan perbandingan maka banyak siswa dalam kelas tersebut adalah:\njml perbandingan\n=\n×\nselisih siswa\nsel perbandingan\n4\n+\n3\n=\n×\n6\n−\n4\n3\n7\n×\n=\n6\n1\n=\n42siswa\n\nJawaban: C",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-054-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-055",
+   "nomor": 55,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-055-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "55. 2.125 + 2.135 + 2.145 + 2.155 + 2.165 +\n2.175 + 2.185 + 2.195 = 17.280\n17.280\n=\n=\nRata-rata\n2.160\n8\n\nJawaban: C",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-055-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-056",
+   "nomor": 56,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-056-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "56. Perhatikan gambar berikut.\n12 cm\n12 cm\n12 cm\nLuas persegi besar = 144 cm²\nSisi persegi besar = 12 cm\nDiameter lingkaran = sisi persegi besar =\n12 cm\nJadi, keliling lingkaran = πd = 12π\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-056-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-057",
+   "nomor": 57,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-057-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "57. Promosi berhasil meningkatkan omzet penjualan dua kali lipat untuk handuk dan jaket. Tabel setelah adanya promosi:\nJenis\nOmzet\nKeuntungan\nUntung\nBarang\n(juta)\n(%)\n(juta)\nHanduk\n80\n25%\n20\nBuah\n50\n40%\n20\nBiscuit\n40\n50%\n20\nJaket\n50\n10%\n5\nAlat tulis\n50\n20%\n10\nTotal keuntungan\n75\n\nJawaban: E",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-057-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-058",
+   "nomor": 58,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-058-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "58. Misalkan, bilangan yang dimaksud adalah abcd.\n(i) Jumlah keempat angka adalah 12.\na + b + c + d = 12\n(ii) Angka pertama ditambah angka ketiga sama dengan angka keempat dikurangi angka kedua.\na + c = d – b\n(iii) Angka ketiga sama dengan selisih angka pertama dan kedua.\nc = a – b atau c = b – a\n(iv) Angka keempat dibagi angka kedua sama dengan angka pertama dibagi angka ketiga.\nPaling mudah adalah dengan mengecek satu persatu.\nA. 1236\n(i) 1 + 2 + 3 + 6 = 12 (benar)\n(ii) 1 + 3 = 6 – 2 (benar)\n(iii) 3 = 2 – 1 (salah)\nB. 1326\n(i)  1 + 3 + 2 + 6 = 12 (benar)\n(ii) 1 + 2 = 6 – 3 (benar)\n(iii) 2 = 3 – 1 (benar)\n(iv) 6 : 3 = 1 : 2 (salah)\nC. 1632\n(i) 1 + 6 + 3 + 2 = 12 (benar)\n(ii) 1 + 3 = 2 – 3 (salah)\nD. 2136\n(i) 2 + 1 + 3 + 6 = 12 (benar)\n(ii) 2 + 3 = 6 – 1 (benar)\n(iii) 3 = 2 – 1 (salah)\nE. 2316\n(i) 2 + 3 + 1 + 6 = 12 (benar)\n(ii) 2 + 1 = 6 – 3 (benar)\n(iii)  1 = 3 – 2 (benar)\n(iv) 6 : 3 = 2 : 1 (benar)\n\nJawaban: E",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-058-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-059",
+   "nomor": 59,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-059-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "59. Perbedaan utama gambar tersebut adalah pada komposisi warna hitam putih lingkaran. Semua gambar memiliki 6 lingkaran hitam dan 4 lingkaran putih, kecuali gambar A memiliki 5 lingkaran hitam dan 5 lingkaran putih.\n\nJawaban: A",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-059-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-060",
+   "nomor": 60,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-060-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "60. Perbedaan utama gambar tersebut adalah pada komposisi warna hitam putih bangun lingkaran dan persegi.\n\nJawaban: E",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-060-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-061",
+   "nomor": 61,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-061-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "61. Gambar berotasi 90° berlawanan arah jarum jam. Perhatikan juga posisi lingkaran.\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-061-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-062",
+   "nomor": 62,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-062-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "62. Perhatikan gambar berikut.\ngaris\ngaris\ngaris vertikal\nhorizontal\nhorizontal\nbertambah 1\nbertambah 1\nbertambah 1\nBangun lingkaran, segienam, bintang, dan segitiga bergeser 1 langkah searah jarum jam.\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-062-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-063",
+   "nomor": 63,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-063-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "63. Gambar berotasi 90° searah jarum jam. Perhatikan juga keempat arah panah.\n\nJawaban: C",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-063-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-064",
+   "nomor": 64,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-064-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "64. Perhatikan pembahasan berikut. Bertambah 1 titik lingkaran.\nPosisi tetap\nPosisi\nBerotasi 45° berlawanan\ntetap\narah jarum jam.\n\nJawaban: A",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-064-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-065",
+   "nomor": 65,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-02-065-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "65. Perhatikan pembahasan berikut. Berotasi 45° searah jarum jam. Berotasi 45° berlawanan arah jarum jam.\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-02-065-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-02-066",
+   "nomor": 66,
+   "kategori": "TKP",
+   "pertanyaan": "Untuk meningkatkan penjualan produk saya melalui media sosial, salah satu cara yang saya tempuh adalah memberikan keuntungan kepada pembeli dengan tidak membebankan biaya pengiriman. Kemudian ada seorang pembeli yang membeli produk termurah saya dan ternyata dia berasal dari kota yang sangat jauh sehingga biaya kirimnya sangat mahal dan melebihi yang saya duga. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Tetap mengirimkan barang sesuai kesepakatan karena saya memang tidak mencantumkan minimal\npembelian sebagai syarat",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Tetap mengirimkan barang sesuai kesepakatan karena dia tidak berbeda seperti pelanggan lain yang ingin mendapatkan keuntungan dari program ini",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Memintanya untuk menambah barang belanjaan supaya saya tidak terlalu dirugikan",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Dengan sangat terpaksa tidak menerima pesanan tersebut karena biaya pengiriman yang sangat mahal",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Dengan sangat terpaksa memintanya untuk ikut membayar separuh biaya pengiriman",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-067",
+   "nomor": 67,
+   "kategori": "TKP",
+   "pertanyaan": "Pemimpin instansi menginginkan masukan dari para staf terkait inovasi untuk meningkatkan pelayanan publik di kantor kami. Hal yang menurut saya penting dan akan saya usulkan adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Tetap membuka sebagian loket pelayanan pada saat istirahat",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Menambahkan pendingin ruangan pada ruang tunggu pelayanan",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Menyediakan makanan ringan dan minuman di ruang tunggu pelayanan",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Menambah pelayanan melalui aplikasi online sebagai salah satu pilihan pelayanan",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Menambah fasilitas yang dapat mempermudah masyarakat saat\npelayanan",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-068",
+   "nomor": 68,
+   "kategori": "TKP",
+   "pertanyaan": "Sebagai seorang desainer grafis, Anda dituntut untuk memberikan sebuah karya terbaik kepada pelanggan. Ketika seorang pelanggan datang meminta sebuah jasa desain iklan untuk usahanya, Anda akan mengutamakan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memberikan desain iklan yang penuh dengan sentuhan artistik",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Memberikan desain iklan yang menampung seluruh ide dari\npelanggan",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Memberikan desain iklan yang kekinian dan mampu bersaing",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Memberikan desain iklan yang mampu merepresentasikan usaha dari pelanggan",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Memberikan desain iklan yang merupakan hasil kolaborasi ide saya dan pelanggan",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-069",
+   "nomor": 69,
+   "kategori": "TKP",
+   "pertanyaan": "Seseorang menghubungi saya di luar jam kerja dan meminta untuk mendapatkan pelayanan surat-menyurat. Untuk keamanan, saya memang biasa membawa stempel dan semua keperluan surat-menyurat selalu bersama saya. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memintanya datang ke rumah\ndan memberinya pelayanan yang dibutuhkan",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Menanyakan terlebih dahulu pelayanan yang dimintanya, barangkali di luar wewenang saya",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Memintanya untuk datang ke\nkantor saat jam pelayanan untuk mendapatkan pelayanan",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Memasukkannya dalam daftar janji pelayanan saya untuk keesokan harinya",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Menghubungi pimpinan dan meminta pertimbangan untuk melakukan pelayanan di luar jam kerja",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-070",
+   "nomor": 70,
+   "kategori": "TKP",
+   "pertanyaan": "Sudah menjadi kebijakan di restoran kami bahwa karyawan tidak boleh menerima uang tip langsung dari pelanggan dan telah disediakan tempat khusus untuk uang tip yang pada akhir jam kerja akan dibagi rata pada seluruh karyawan. Suatu hari teman masa kecil saya datang ke restoran, dan setelah selesai dia bermaksud untuk memberikan uang tip dalam jumlah yang sangat besar kepada saya. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "M e n e r i m a n y a  d a n  l a n g s u n g meletakkannya di tempat khusus untuk uang tip",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Menerimanya dan mengambil sebagian kecil sebelum meletakkannya di tempat khusus untuk uang tip",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta teman saya untuk langsung meletakkan uang tip pada tempat khusus yang telah disediakan",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Menerimanya untuk saya karena saya yakin dia memberi jumlah yang besar khusus untuk saya",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Menolak dan meminta teman saya untuk memberi tip yang sewajarnya saja di tempat khusus uang tip",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-071",
+   "nomor": 71,
+   "kategori": "TKP",
+   "pertanyaan": "Seorang teman mendatangi saya dan ingin belajar berbisnis kepada saya karena dia melihat usaha jual beli yang saya lakukan berjalan dan berkembang dengan baik. Saya melihat dia memiliki kemampuan untuk bebisnis, tetapi terkendala modal usaha yang belum dimilikinya. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memintanya untuk mengumpulkan modal usaha terlebih dahulu sebelum belajar mengelola sebuah bisnis",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Meminjaminya modal usaha supaya dia bisa segera memulai usahanya sendiri",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Mengajaknya menjadi mitra usaha saya untuk mengembangkan\npenjualan produk saya",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Mengajarinya langkah-langkah yang diperlukan untuk mengembangkan bisnis",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Mengajaknya untuk membantu saya berjualan terlebih dahulu supaya dia bisa mengumpulkan modal usaha",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-072",
+   "nomor": 72,
+   "kategori": "TKP",
+   "pertanyaan": "Akhir-akhir ini rekan kerja saya sejak lama di divisi penjualan berubah sikapnya kepada saya dan sedikit susah diajak berkomunikasi. Setelah saya selidiki ternyata dia merasa kesal karena saya mendapatkan bonus penjualan lebih banyak dari dirinya selama beberapa bulan terakhir. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mendekati dan mengajaknya bekerja sama supaya bulan berikutnya kami bisa mendapatkan bonus penjualan yang sama",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Melaporkan permasalahan ini kepada atasan dan meminta atasan untuk memberikan solusi terbaik kepada kami",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Membiarkan saja dan berusaha untuk membatasi komunikasi dengannya terbatas pada hal-hal yang penting saja",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Menyemangatinya supaya bekerja lebih baik untuk bisa mendapatkan bonus penjualan yang lebih baik",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Mendiamkannya dan berharap dia bisa menyadari bahwa apa yang di lakukan terhadap saya tersebut bukan sebuah hal yang baik",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-073",
+   "nomor": 73,
+   "kategori": "TKP",
+   "pertanyaan": "Suatu hari dua orang karyawan saya terlibat dalam sebuah pertikaian yang ternyata disebabkan oleh masalah utang-piutang. Seorang karyawan berutang dalam jumlah yang cukup besar kepada karyawan yang lain dan tidak kunjung mengangsur utangnya. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminta karyawan yang berhutang untuk memberikan sebuah jaminan sampai dia bisa menyelesaikan utangnya",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Mengambil keputusan dengan\nmemotong gaji karyawan tersebut untuk membayarkan utangnya",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta mereka berdua untuk tetap bekerja baik dan tidak membuat keributan di kantor",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Meminta mereka berdua untuk\nmenyelesaikan masalah tersebut di luar kantor",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Mempertemukan keluarga kedua karyawan tersebut supaya masalah tersebut bisa diselesaikan secara kekeluargaan",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-074",
+   "nomor": 74,
+   "kategori": "TKP",
+   "pertanyaan": "Seorang relasi di bagian penjualan mendatangi kantor dan menjelaskan bahwa dia sedang mengalami masalah finansial sehingga sedikit kesusahan untuk membayar utangnya dan meminta solusi untuk mengatasi hal tersebut. Solusi yang akan saya berikan adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memintanya tetap berjualan dan akan memotong seluruh komisi penjualannya untuk mengangsur utangnya",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Memintanya tetap berjualan dan akan memotong sebagian komisi penjualan-nya untuk mengangsur utangnya",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Berhenti memasok barang sementara sampai seluruh utangnya dilunasi",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Berhenti memasok barang sementara sampai sebagian utangnya dilunasi",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Memberinya kesempatan untuk tetap berjualan dan memintanya sedikit demi sedikit mulai mengangsur utangnya",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-075",
+   "nomor": 75,
+   "kategori": "TKP",
+   "pertanyaan": "Saya bekerja sebagai tenaga keamanan di suatu perusahaan dengan sistem shift. Dalam setiap shift, terdapat dua orang yang berjaga. Namun, bulan ini saya mendapatkan teman jaga yang sering sekali tidur saat bertugas. Mendapati kondisi ini, saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Melaporkan hal tersebut kepada atasan supaya bisa diambil tindakan tegas terhadap teman saya tersebut",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Berusaha mengajak teman jaga saya mengobrol dan berkeliling sehingga dia tidak memiliki kesempatan untuk tidur",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Membagi jadwal jaga secara\nbergantian sehingga saya bisa tidur juga di sebagian waktu jaga",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Mengajaknya berbicara dan\nmenasehatinya mengenai kewajiban untuk terjaga saat bekerja",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Menghadap atasan dan meminta untuk berganti pasangan jaga tanpa membicarakan tindakan teman saya tersebut",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-076",
+   "nomor": 76,
+   "kategori": "TKP",
+   "pertanyaan": "Seorang relasi perusahaan mendatangi saya dan meminta bantuan utang untuk acara pernikahan anaknya. Saya tidak terlalu mengenalnya secara pribadi, tetapi dia merupakan relasi yang sangat penting bagi perusahaan. Tindakan yang akan saya ambil adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengajak teman-teman di perusahaan m e n g u m p u l k a n  u a n g  u n t u k dipinjamkan kepada relasi tersebut",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Meminjamkan uang kepada relasi tersebut menggunakan uang pribadi meskipun jumlahnya kurang dari yang diinginkan",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Meminjamkan uang kepada relasi tersebut menggunakan uang\nperusahaan karena peran relasi tersebut sangat penting",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Dengan berat hari menolak permintaan tersebut karena perusahaan tidak mengizinkan hal tersebut",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Mengomunikasikan hal tersebut dengan teman-teman sekantor untuk mengambil keputusan terbaik",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-077",
+   "nomor": 77,
+   "kategori": "TKP",
+   "pertanyaan": "Drainase di lingkungan tempat tinggal kami sudah sangat rusak dan harus diperbaiki dengan segera. Dari hasil keputusan rapat warga, sudah ditentukan bahwa setiap warga bertanggung jawab akan biaya perbaikan drainase yang terletak di depan rumah masing-masing. Namun, ada beberapa warga yang merasa keberatan dengan biaya tersebut, padahal saya tahu mereka adalah orang yang cukup mampu untuk membayar biaya perbaikan drainase tersebut. Melihat hal tersebut saya ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Merasa sedih karena mereka\nmerendahkan dirinya dengan berpura-pura tidak mampu membayar biaya perbaikan drainase",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta warga lain untuk membantu kekurangan biaya drainase sehingga drainase dapat diperbaiki seluruhnya",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta mereka untuk menghargai hasil keputusan rapat RT karena semua warga berkorban hal yang sama",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Mengusulkan untuk memperbaiki drainase pada bagian-bagian depan rumah warga yang setuju saja",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Meminta pengurus RT untuk menindak-lanjuti kondisi tersebut karena perbaikan drainase harus segera berjalan",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-078",
+   "nomor": 78,
+   "kategori": "TKP",
+   "pertanyaan": "Dalam perjalanan pulang kerja saat sedang menunggu bus datang, saya melihat seorang nenek mengalami kesulitan menyeberang jalan. Saat saya ingin membantunya, dari kejauhan terlihat bus yang saya tunggu sudah mendekat. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminta orang lain yang ada di sekitar untuk menolong nenek tersebut karena saya harus menaiki bus tersebut",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Segera menuju bus dan berharap ada orang yang dapat menolong nenek tersebut",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Menolong nenek tersebut terlebih dahulu dan akan menunggu bus berikutnya",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Memberi tanda kepada supir bus untuk menunggu saya selagi saya menolong nenek tersebut",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Menuju bus dengan perasaan bersalah karena tidak bisa menolong nenek tersebut",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-079",
+   "nomor": 79,
+   "kategori": "TKP",
+   "pertanyaan": "Setahun terakhir ini seorang teman dekat mempercayakan kepada saya untuk mengelola usahanya. Semua ide pengembangan dan pengelolaan sudah saya coba, tetapi hasil yang dicapai menurun dibandingkan hasil tahun sebelumnya. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengevaluasi kekurangan dan akan memperbaikinya secepatnya",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta maaf dan berjanji akan segera memperbaiki keadaan perusahaan",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Merasa sedih karena telah mengecewa-kan teman saya yang telah memberi kepercayaan",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Berusaha mencari cara baru untuk meningkatkan performa dan keuntung-an perusahaan",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Merasa biasa saja karena untung dan rugi merupakan hal yang biasa dalam sebuah usaha",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-080",
+   "nomor": 80,
+   "kategori": "TKP",
+   "pertanyaan": "Orang tua Rudi melarangnya untuk bepergian di malam hari karena maraknya aksi perampokan kendaraan bermotor di tengah jalanan sepi. Padahal sebagai anak muda, Rudi senang dan memerlukan waktu untuk berkumpul bersama teman-temannya. Rudi sebaiknya….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengurangi kegiatan keluar malam dan hanya keluar pada hari-hari tertentu saja",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Mematuhi orang tua dan mengajak teman-teman untuk berkumpul malam di rumah",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Mematuhi orang tua dengan perasaan kecewa karena merasa terkekang kebebasannya",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Hanya keluar malam pada saat yang sangat penting dan berusaha untuk kembali saat jalanan masih ramai",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Tetap keluar malam, tetapi berusaha untuk selalu mengajak teman supaya tidak sendirian saat di jalan",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-081",
+   "nomor": 81,
+   "kategori": "TKP",
+   "pertanyaan": "Dalam sebuah rapat RT, saya memberikan sebuah usulan yang didukung oleh sebagian besar warga. Namun, tiba-tiba ada seorang tokoh yang berpengaruh di desa kami menolak usulan tersebut dan membuat warga menjadi bingung untuk memilih. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengusulkan dilakukan voting tertutup untuk membuat pilihan yang diinginkan oleh warga",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Menarik usulan saya karena saya tidak ingin membuat warga menjadi bingung untuk memilih",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Mempertahankan usulan saya dengan memberikan alasan-alasan yang membuat warga menjadi lebih tertarik",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Menanyakan kekurangan usulan saya sehingga membuat tokoh tersebut menolaknya",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Berharap usulan saya tersebut bisa diterima, meskipun dengan perbaikan-perbaikan di beberapa bagian",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-082",
+   "nomor": 82,
+   "kategori": "TKP",
+   "pertanyaan": "Sebagai petugas lapangan, saya diharuskan untuk memasukkan laporan kegiatan ke dalam aplikasi pada hari itu juga. Saat saya mengisi laporan ke dalam aplikasi, tanpa saya sadari saya melintasi waktu tengah malam sehingga sebagian kegiatan saya kemarin tertanggal sebagai pekerjaan hari ini. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memberikan laporan tertulis kepada atasan yang menjelaskan kejadian tersebut",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Menghadap atasan dan memberikan laporan atas kejadian tersebut",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Menghubungi ahli IT kantor yang bertugas mengelola aplikasi tersebut dan memintanya untuk mengubah tanggal",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Membiarkan saja dan tidak akan melakukan kegiatan pada hari ini karena laporan kegiatan sudah terisi",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "M e m b i a r k a n  s a j a  d a n  a k a n menjelaskan jika ditanya terkait kejadian tersebut",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-083",
+   "nomor": 83,
+   "kategori": "TKP",
+   "pertanyaan": "Saat sedang memasukkan laporan, sistem yang saya gunakan untuk mengerjakan mengalami masalah. Padahal saya baru saja menyelesaikan separuh pekerjaan dan laporan tersebut ditunggu untuk dianalisis keesokan harinya. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Segera menghubungi atasan untuk melaporkan kejadian tersebut dan meminta arahan lebih lanjut",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Berusaha memperbaiki sistem\ntersebut dengan mencari referensi dari internet",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Langsung membuat laporan secara manual sebagai pengganti karena sistem mengalami masalah",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Menunggu sampai sistem normal kembali dan akan melanjutkan memasukkan laporan",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Menghubungi teknisi IT kantor untuk memberitahukan kondisi tersebut dan meminta untuk segera diperbaiki",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-084",
+   "nomor": 84,
+   "kategori": "TKP",
+   "pertanyaan": "Saya ditugaskan untuk memasukkan laporan keuangan tahunan kantor ke dalam website Pemerintah Daerah. Kesempatan yang diberikan hanyalah sekali input, tanpa masa perbaikan sama sekali. Untuk menghindari kesalahan yang mungkin terjadi dalam pengisian laporan, saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengecek satu persatu bagian yang saya masukkan dan memastikannya sudah sesuai dengan data asli",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Membuat rangkuman garis besar laporan keuangan dan menuliskannya dalam catatan ringkas",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Memasukkan laporan keuangan\ntersebut saat saya dalam kondisi tubuh yang segar dan fokus",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Membuat simulasi laporan secara manual untuk memastikan tidak ada kesalahan",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Meminta teman untuk mendampingi saya dan membacakan laporan, sementara saya bertugas untuk memasukkannya",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-085",
+   "nomor": 85,
+   "kategori": "TKP",
+   "pertanyaan": "Saya bekerja sebagai seorang guru olahraga di sebuah sekolah menengah atas di kota saya. Di masa pandemi Covid-19 ini, sekolah memberlakukan Belajar Dari Rumah pada seluruh siswanya sehingga setiap guru harus memberikan materi belajar secara online. Strategi dan media yang saya gunakan untuk memberikan materi ajar kepada murid saya adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Membentuk sebuah grup Whatsapp untuk sarana komunikasi antara seluruh anak didik dengan saya",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Membuat powerpoint materi\npembelajaran dan mengirimkan kepada murid untuk dipelajari",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta murid belajar mandiri dan memberikan soal secara berkala melalui ujian online",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Melaksanakan tatap muka secara teratur melalui video meeting dan menjelaskan materi melalui sarana tersebut",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Membuat video pengajaran dan tutorial praktik kegiatan olahraga yang bisa dilaksanakan murid di rumah",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-086",
+   "nomor": 86,
+   "kategori": "TKP",
+   "pertanyaan": "Saya sedang membangun sebuah usaha baru yang bergerak dalam bidang produksi makanan ringan. Untuk memperkenalkan usaha saya secara lebih luas langkah yang menurut saya paling efektif dan efisien untuk dilakukan adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menggunakan media sosial untuk promosi produk saya",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Melaksanakan promosi langsung dengan membagikan sampel gratis di keramaian",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta bantuan teman-teman dekat saya untuk mengenalkan produk saya pada kenalan mereka",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Membuat sebuah acara promosi khusus dengan mendatangkan bintang tamu untuk menarik pengunjung",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Memberikan tambahan gratis untuk setiap pembelian tertentu guna menarik lebih banyak pelanggan",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-087",
+   "nomor": 87,
+   "kategori": "TKP",
+   "pertanyaan": "Untuk meningkatkan kedisiplinan pegawai, kantor memutuskan untuk menerapkan absensi elektronik di seluruh cabang. Namun, kebetulan mesin absensi di kantor cabang yang saya pimpin rusak setelah seminggu pemakaian dan tidak dapat digunakan untuk absen. Melihat kondisi ini saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengundang ahli elektronik untuk segera memperbaikinya",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Segera melaporkan ke kantor pusat dan menunggu tindak lanjutnya",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "M e m b i a r k a n  s a j a  d a n  a k a n menggunakan absen manual seperti sebelumnya",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Membeli mesin absensi elektronik yang baru untuk menggantikan mesin yang rusak tersebut",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Meniadakan absensi sampai mesin elektronik tersebut selesai diperbaiki",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-088",
+   "nomor": 88,
+   "kategori": "TKP",
+   "pertanyaan": "Kantor tempat Anda bekerja berencana untuk melakukan perjalanan wisata ke luar pulau dan Anda dipercaya untuk melakukan survei tentang tempat-tempat wisata yang layak dikunjungi di pulau tersebut. Untuk mempermudah pelaksanaan survei tersebut, Anda akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Melakukan perjalanan awal ke pulau tersebut dan melakukan survei lokasi secara langsung",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta informasi dari teman yang pernah melakukan perjalanan wisata ke pulau tersebut",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Melakukan survei melalui internet tentang lokasi-lokasi destinasi wisata yang menarik di pulau tersebut",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Menggunakan jasa agen perjalanan untuk melakukan survei tersebut supaya lebih tepat sasaran",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Meminta teman yang tinggal di pulau tersebut untuk mengirimkan foto-foto lokasi destinasi wisata terbaik yang ada di pulau tersebut",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-089",
+   "nomor": 89,
+   "kategori": "TKP",
+   "pertanyaan": "Bekerja sebagai penjaga malam di sebuah perumahan memiliki tantangan yang berbeda daripada sebagai penjaga malam di tempat lain karena selain harus menjaga keamanan, kita juga harus mampu bersosialisasi dengan warga penghuni perumahan, salah satu caranya adalah dengan membantu saat mereka membutuhkan pertolongan. Saat saya sedang bertugas di pos jaga, datang seorang warga meminta tolong saya untuk membelikan makan malam untuk anaknya.\nSaya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memanfaatkan jasa pengantaran online untuk membelikannya makan malam",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Membelikannya makan malam dari tempat terdekat agar saya bisa segera kembali ke pos jaga",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Membelikannya makan malam dan meminta tolong untuk menjaga pos saat saya pergi",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Meminta teman untuk membelikan pesanan makan malam tersebut sehingga saya tetap bisa berjaga",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Membelikannya makan malam karena upah yang diberikan bisa untuk tambahan penghasilan",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-090",
+   "nomor": 90,
+   "kategori": "TKP",
+   "pertanyaan": "Suatu hari perusahaan memutuskan bahwa karyawan harus bekerja lembur malam secara bergantian untuk menyelesaikan pekerjaan yang sudah mendekati masa tenggat. Padahal di malam hari saya harus membantu orang tua berjualan nasi goreng untuk membantu perekonomian keluarga kami. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminta izin tidak ikut lembur malam dan menggantinya dengan lembur di hari minggu",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Mengambil jatah pekerjaan lebih banyak di siang hari sehingga tidak perlu ikut lembur",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Mengikuti lembur malam sampai selesai dan langsung menuju tempat orang tua berjualan",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Meminta izin pada orang tua tidak ikut membantu berjualan saat mendapat jatah lembur malam",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Mengikuti lembur malam hanya sampai saat jam jualan orang tua karena saya harus membantu orang tua",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-091",
+   "nomor": 91,
+   "kategori": "TKP",
+   "pertanyaan": "Atasan memberikan tugas baru di luar tugas rutin yang biasa Anda kerjakan. Dalam pelaksanaan tugas tersebut, Anda menemukan kendala-kendala baru yang Anda belum pernah alami sebelumnya.\nAnda akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Berusaha sekeras mungkin untuk menghadapi dan mencari jalan keluar dari kendala tersebut"
+    },
+    {
+     "kode": "B",
+     "teks": "Berkonsultasi dengan teman kantor yang lebih senior tentang cara menghadapi kendala tersebut"
+    },
+    {
+     "kode": "C",
+     "teks": "Mengomunikasikan kendala tersebut kepada atasan dan meminta saran pemecahannya"
+    },
+    {
+     "kode": "D",
+     "teks": "Berkonsultasi dengan teman kantor yang pernah menghadapi tugas dan kendala serupa"
+    },
+    {
+     "kode": "E",
+     "teks": "Melihat sejauh mana kendala tersebut mengganggu pengerjaan tugas yang saya laksanakan"
+    }
+   ],
+   "tanpaNilai": true,
+   "catatan": "Soal ini tidak dihitung dalam skor karena tabel bobot pada sumbernya bermasalah."
+  },
+  {
+   "id": "prediksi-02-092",
+   "nomor": 92,
+   "kategori": "TKP",
+   "pertanyaan": "Sebagai pengusaha konveksi saya dikenal karena selalu memberikan kualitas terbaik kepada pelanggan saya. Suatu hari sebuah perusahaan datang memesan seragam untuk seluruh karyawannya dan meminta untuk dikerjakan dengan cepat tanpa mempedulikan kualitas hasil seragam.\nSaya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminta sedikit tambahan waktu supaya pengerjaan seragam bisa maksimal dan memberikan hasil terbaik",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Berusaha memenuhi permintaan dan mengupayakan supaya hasilnya tidak mengecewakan",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Menolak permintaan tersebut karena menurunkan kualitas bisa membuat usaha saya terlihat buruk",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Menyarankan perusahaan tersebut untuk memesan di tempat lain yang saya tahu tidak terlalu mengutamakan kualitas",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Menyarankan perusahaan tersebut untuk mengutamakan kualitas supaya karyawan mendapatkan seragam dengan kualitas yang baik",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-093",
+   "nomor": 93,
+   "kategori": "TKP",
+   "pertanyaan": "Saya bekerja sebagai seorang supir di sebuah instansi pemerintahan di kota saya. Suatu hari saya harus mengantarkan sejumlah pegawai melakukan perjalanan ke luar kota. Di tengah jalan saya sedikit kurang berkonsentrasi dalam berkendara karena belum sempat sarapan saat berangkat. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminta ijin untuk berhenti sementara di tempat makan supaya saya bisa mengisi perut",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Berusaha mengendarai dengan sebaiknya sampai saat istirahat makan tiba",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta bekal roti dari pegawai yang kebetulan membawanya sebagai pengganjal perut",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Mencoba menahan rasa lapar dan merasa menyesal karena tidak sempat sarapan",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Mempercepat laju kendaraan supaya cepat sampai di tempat istirahat untuk makan",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-094",
+   "nomor": 94,
+   "kategori": "TKP",
+   "pertanyaan": "Dalam sebuah perlombaan, saya tidak berhasil menjadi yang terbaik. Saya akan ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Biasa saja",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Tetap berlatih seperti biasa",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Terpukul dan merasa gagal",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Akan mencobanya lagi dan berusaha dengan lebih baik",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Mengevaluasi kegagalan saya",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-095",
+   "nomor": 95,
+   "kategori": "TKP",
+   "pertanyaan": "Setelah diterima sebagai PNS, sepuluh tahun berikutnya saya rasa saya akan berada di posisi ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Lebih baik dari saat ini",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Sama seperti saat ini",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Belum jelas karena saya tidak tahu nasib saya",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Sama seperti saat ini, tetapi berbeda tempat kerja",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Bukan PNS lagi",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-096",
+   "nomor": 96,
+   "kategori": "TKP",
+   "pertanyaan": "Saat terjadi kekosongan pimpinan di bagian tempat saya bekerja, saya diberikan tugas untuk menjadi pelaksana tugas pimpinan.\nSaya akan ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminta waktu untuk memikirkannya",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Menolaknya karena beban kerjanya sungguh berat",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Menerima dan melaksanakan dengan sebaik mungkin",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Menolak dan menyarankan teman lain untuk menggantikan saya",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Menerima dan meminta bantuan teman untuk membantu saya",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-097",
+   "nomor": 97,
+   "kategori": "TKP",
+   "pertanyaan": "Saya sangat senang melakukan perjalanan dan berpetualang karena ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memberikan energi baru untuk bekerja",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Bisa melakukan hal-hal baru",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Bisa melupakan beban pekerjaan",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Membuat hati menjadi tenang",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Bisa bertemu dengan banyak orang baru",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-098",
+   "nomor": 98,
+   "kategori": "TKP",
+   "pertanyaan": "Dalam menghadapi sebuah permasalahan, biasanya saya mempunyai ide-ide yang ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Sama dengan banyak orang",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Segar dan memberi solusi",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Sedikit ketinggalan jaman",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Biasa saja",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Bisa diterima banyak orang",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-099",
+   "nomor": 99,
+   "kategori": "TKP",
+   "pertanyaan": "Perusahaan membutuhkan masukan terkait sistem kerja baru dan fasilitas karyawan untuk tahun depan. Saya akan ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Membiarkan orang lain mengajukan ide terlebih dahulu",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Memberi masukan hanya apabila diperintahkan oleh atasan",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Tidak ikut memberikan masukan",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Memberi masukan sistem kerja yang efektif untuk perusahaan dan karyawan",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Mendukung ide dari teman dekat saya",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-100",
+   "nomor": 100,
+   "kategori": "TKP",
+   "pertanyaan": "Saat sedang menikmati makan siang pada jam istirahat, tiba-tiba datang seorang tamu yang membutuhkan pelayanan di kantor saya. Kebetulan teman saya di bagian tersebut sedang keluar, saya akan ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menelepon teman saya untuk segera kembali ke kantor",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Segera membantu tamu tersebut sebisa saya",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta teman yang lain untuk menemani tamu tersebut",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Membiarkan saja karena itu bukan tanggung jawab saya",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Menerima tamu tersebut dan memin-tanya untuk menunggu",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-101",
+   "nomor": 101,
+   "kategori": "TKP",
+   "pertanyaan": "Berkembangnya teknologi sangat memudahkan hidup manusia. Berbagai macam layanan berbasis aplikasi bermunculan, termasuk pinjaman online yang dapat membantu orang mendapatkan pinjaman dana dengan cepat. Saat terpaksa harus menggunakan pinjaman online, halyang saya lakukan adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminjam dengan batas paling minim yang diberikan",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Meminjam sesuai kebutuhan saya",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Membaca ketentuan dan persyaratan dengan saksama",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Meminjam sesuai kemampuan saya membayar",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Memanfaatkannya untuk meminjam modal usaha",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-102",
+   "nomor": 102,
+   "kategori": "TKP",
+   "pertanyaan": "Bisnis online tumbuh sangat pesat di Indonesia. Banyak orang yang memperoleh keberhasilan melalui bisnis online. Melihat peluang yang sangat menjanjikan ini, saya mencoba memulai usaha online berjualan dengan memanfaatkan media sosial. Untuk memperkenalkan produk saya dan mencari pelanggan, strategi yang akan saya tempuh adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Membuat banyak akun di berbagai macam media sosial agar produk saya mudah dikenal",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Memasang iklan pada media sosial untuk menjaring pelanggan",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Fokus pada media sosial tertentu yang sekiranya dapat mendongkrak penjualan",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Mengamati orang yang sudah berhasil dan meniru cara promosinya",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Menetapkan target pasar dan\nmenggunakan media sosial yang sesuai untuk menjangkaunya",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-103",
+   "nomor": 103,
+   "kategori": "TKP",
+   "pertanyaan": "Untuk alasan keamanan, pemimpin perusahaan memutuskan untuk memasang CCTV di setiap ruangan dan beberapa sudut kantor. Namun, saya merasa alasan utama adalah untuk memantau kinerja para pegawai. Berdasarkan pada pemikiran itu, saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Melakukan protes pada pimpinan karena mengambil keputusan tersebut",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "M e n j a u h i  z o n a  C C T V  s a a t membutuhkan waktu istirahat bekerja",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Tetap bekerja seperti biasa dan tidak terpengaruh adanya pemasangan CCTV di ruangan",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Bekerja lebih giat karena semua kegiatan saya akan terpantau oleh CCTV",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Mengajak teman-teman yang tidak nyaman dengan pemasangan CCTV melakukan protes kepada pimpinan",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-104",
+   "nomor": 104,
+   "kategori": "TKP",
+   "pertanyaan": "Pembatasan Sosial Berskala Besar berimbas kepada banyak bidang, termasuk pendidikan. Kegiatan belajar mengajar tatap muka langsung harus berganti kegiatan belajar di rumah sehingga guru dituntut untuk kreatif dalam mengisi kegiatan belajar. Sebagai seorang tenaga pendidik, melihat kondisi ini saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memberikan siswa saya bahan ajar secara berkala sesuai jadwal mata pelajaran",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta siswa untuk mengerjakan dan mengisi seluruh lembar kerja siswa dan mengirimkannya secara bertahap melalui email",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Melihat kegiatan belajar siswa satu per satu setiap hari dengan meminta mereka mengirimkan foto kegiatan belajar mereka",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Mengadakan kelas tatap muka dengan menggunakan aplikasi video meeting supaya siswa tetap mendapatkan materi belajar yang sesuai",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Membuat video tentang materi ajar dan mengirimkannya kepada semua siswa",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-105",
+   "nomor": 105,
+   "kategori": "TKP",
+   "pertanyaan": "Saya adalah petugas penyuluh pertanian dengan beberapa kelompok binaan yang tersebar di berbagai lokasi. Sebagian besar kelompok binaan terletak di lokasi yang sulit saya jangkau sehingga frekuensi untuk mengunjungi lokasi sangat kurang. Upaya yang saya gunakan untuk memaksimalkan penyuluhan di tengah kurangnya kunjungan langsung adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengumpulkan seluruh ketua\nkelompok untuk pertemuan evaluasi di kantor seminggu sekali",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Memberikan target pekerjaan saat kunjungan dan mengevaluasi hasilnya saat kunjungan berikutnya",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Menggunakan telepon atau aplikasi pesan untuk berkomunikasi terkait info penyuluhan dan perkembangan kelompok",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Menyuruh mereka untuk aktif menghubungi saya saat mereka membutuhkan saya",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Menghubungi kelompok secara rutin seminggu sekali melalui telepon untuk memonitor perkembangan",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-106",
+   "nomor": 106,
+   "kategori": "TKP",
+   "pertanyaan": "Perkembangan dunia teknologi yang sangat pesat telah menumbuhkan era baru dengan teknologi informasi dan komunikasi memegang peranan yang sangat penting dalam setiap sendi kehidupan. Hal ini menurut saya adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Hal tak terhindarkan dari adanya kemajuan zaman",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Sebuah peluang yang bisa membawa kita kepada era yang lebih baik",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Sebuah kondisi yang harus dimanfaatkan untuk meraih keuntungan",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Hal yang harus disikapi dengan bijak terkait efek positif dan negatif yang ditimbulkan",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Hal yang tidak asing karena sudah diprediksi sejak lama",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-107",
+   "nomor": 107,
+   "kategori": "TKP",
+   "pertanyaan": "Anda dipercaya membentuk dan memimpin sebuah tim untuk mengembangkan teknologi informasi dan komunikasi yang akan digunakan untuk meningkatkan pemasaran produk perusahaan. Pimpinan perusahaan mengharapkan Anda bekerja dengan cepat dan terjaga kerahasiaannya. Anda akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memilih teman-teman dekat yang bisa saya percaya untuk menjaga kerahasiaannya",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Mencari orang-orang yang tidak kenal dengan orang-orang kantor",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Menggunakan anak buah saya saat ini yang sudah bisa saya percaya",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Membentuk tim dengan mencari tenaga-tenaga profesional sehingga bisa memberikan hasil yang terbaik",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Memilih beberapa karyawan terbaik kantor dan membuat kesepakatan untuk merahasiakan pekerjaan",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-108",
+   "nomor": 108,
+   "kategori": "TKP",
+   "pertanyaan": "Internet menjadi salah satu media yang digunakan untuk menyebarkan paham radikal. Berdasarkan data BNPT, sebanyak 9000 website mengandung konten radikalisme dan banyak mahasiswa atau generasi muda di Indonesia yang menjadi responden dari survei yang diselenggarakan BNPT terindikasi rentan dan tertarik pada paham radikal. Sebagai generasi muda, cara yang akan saya lakukan untuk membantu pemerintah melawan penyebaran paham radikal melalui internet adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Melaporkan siapa saja yang\nmenuliskan tentang paham radikal di sosial media",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Menuliskan narasi yang menyejukkan tentang keragaman dan perbedaan di berbagai media internet",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Berhenti menggunakan sosial media supaya terhindar dari pengaruh paham radikal",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Berhenti berhubungan dengan teman-teman dunia maya yang terindikasi terpapar paham radikal",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Mencoba menyadarkan teman-teman dekat saya yang terindikasi terpapar paham radikal",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-109",
+   "nomor": 109,
+   "kategori": "TKP",
+   "pertanyaan": "Saya adalah seorang kepala bidang di sebuah instansi pemerintahan. Suatu hari seorang anak buah memberikan laporan bahwa salah satu bawahan saya yang lain terindikasi terpapar paham radikal. Laporan tersebut disertai bukti-bukti lengkap, salah satunya adalah unggahan di media sosial yang menunjukkan sikap intoleran terhadap agama lain. Menghadapi laporan tersebut yang akan saya lakukan adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memanggilnya dan memberinya\npembinaan terkait ideologi negara dan pentingnya bersikap toleran menghadapi perbedaan di negara ini",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Segera melaporkan hal tersebut kepada pimpinan instansi untuk diambil langkah tindak lanjut",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Berkoordinasi dengan kepala bagian kepegawaian tentang tindak lanjut yang harus saya ambil",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Memanggilnya dan memarahinya serta mengancam akan memecatnya jika dia masih terus melakukan unggahan semacam itu di media sosialnya",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Menunggu bukti lebih kuat lagi sebelum memutuskan untuk mengambil\ntindakan",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-02-110",
+   "nomor": 110,
+   "kategori": "TKP",
+   "pertanyaan": "Pemerintah telah resmi membubarkan HTI pada 19 Juli 2017 lalu, dengan mencabut status badan hukum organisasi kemasyarakatan tersebut. Akan tetapi, seorang tetangga saya yang merupakan simpatisan HTI sampai saat ini masih sering menuliskan di media sosialnya kebencian terhadap tindakan pemerintah yang membubarkan HTI tersebut. Melihat ini saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Membiarkan saja karena hal tersebut tidak berpengaruh terhadap kehidupan pribadi saya",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Mencoba mengingatkannya untuk tidak menuliskan hal-hal yang buruk tentang pemerintah",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Membalas di kolom komentarnya dengan pembelaan kepada tindakan pemerintah tersebut disertai alasan-alasan yang benar",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Menyampaikan hal tersebut kepada Ketua RT untuk diambil tindakan demi kebaikan bersama",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Berkomunikasi dengannya untuk membahas tentang masalah tersebut dan mencoba untuk memberikan pengertian tentang pentingnya tindakan tersebut bagi masa depan bangsa",
+     "skor": 5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# Pekerjaan
+- [x] Pembaruan desain tipografis Soft Blue & Slate dan katalog Tryout 1–6 / Prediksi 1–8.
+- [x] Tahap 1: palet baru, beranda, menu berfungsi, halaman pilihan paket.
+- [x] Tahap 2: mesin ujian terpadu (timer, navigasi nomor dan kategori, simpan sementara, lanjut sesi, penilaian, hasil).
+- [x] Katalog 14 paket dengan status "Belum tersedia", ID unik paket dan soal, dan format JSON per paket terdokumentasi.
+- [x] Tahap 3: bank soal 14 paket (1.450 soal), kunci, bobot TKP, pembahasan, dan gambar figural terintegrasi lewat scripts/impor_bank_soal.py.
+- [x] Pemeriksaan akhir bank soal: pembahasan TIU hitungan dan figural memakai potongan PDF sumber, kedua soal nomor 63 dan gambar yang terpotong dipulihkan dari PDF, skor tiap pilihan TKP tampil, gambar dapat diperbesar.
+- [x] Semua gambar soal dipotong ulang tajam dari PDF sumber; 546 pembahasan teks TWK/TIU dicocokkan dengan PDF.
+- [x] Palet warna tegas (biru kobalt + sorotan jingga) dan indikator beranda "14 paket try out".
+- [x] Finalisasi: Materi dan Info CPNS dihapus; menu hanya Beranda, Simulasi CAT, Tentang Kami, Dukung Kami.
+- [ ] Ekspor/impor riwayat, perkembangan nilai, dan bookmark soal.
+- [x] Dukungan lewat widget SociaBuzz di semua halaman; Saweria dihapus.
+- [ ] Tahap 5: pengujian menyeluruh setelah bank soal masuk.

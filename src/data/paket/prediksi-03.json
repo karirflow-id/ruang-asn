@@ -1,0 +1,3285 @@
+{
+ "id": "prediksi-03",
+ "jumlahSoal": 100,
+ "durasiMenit": 90,
+ "rincian": {
+  "TWK": 30,
+  "TIU": 35,
+  "TKP": 35
+ },
+ "soal": [
+  {
+   "id": "prediksi-03-001",
+   "nomor": 1,
+   "kategori": "TWK",
+   "pertanyaan": "Berdasarkan teori kausalitas, diketahui bahwa sumber formal dari Pancasila adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Kitab Kertanegara"
+    },
+    {
+     "kode": "B",
+     "teks": "Piagam Jakarta"
+    },
+    {
+     "kode": "C",
+     "teks": "Alinea IV Pembukaan UUD 1945"
+    },
+    {
+     "kode": "D",
+     "teks": "Tata kehidupan bangsa Indonesia"
+    },
+    {
+     "kode": "E",
+     "teks": "Hasil sidang BPUPKI I"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "1. Sumber formal Pancasila adalah alinea IV Pembukaan UUD 1945 yang memuat rumusan dan susunan Pancasila secara resmi.\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-002",
+   "nomor": 2,
+   "kategori": "TWK",
+   "pertanyaan": "Sebagai sebuah ideologi, Pancasila mengandung unsur tujuan hidup yang dijabarkan melalui sila yang ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pertama"
+    },
+    {
+     "kode": "B",
+     "teks": "Kedua"
+    },
+    {
+     "kode": "C",
+     "teks": "Ketiga"
+    },
+    {
+     "kode": "D",
+     "teks": "Keempat"
+    },
+    {
+     "kode": "E",
+     "teks": "Kelima"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "2. Tujuan yang ingin dicapai oleh bangsa Indonesia adalah terwujudnya keadilan sosial bagi seluruh rakyat Indonesia tanpa terkecuali. Tujuan tersebut dijabarkan pada Pancasila sila kelima.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-03-003",
+   "nomor": 3,
+   "kategori": "TWK",
+   "pertanyaan": "Nilai-nilai dalam Pancasila akan tetap ada sepanjang masa dalam kehidupan bangsa Indonesia, baik dalam adat istiadat, kebudayaan, kegiatan kenegaraan, maupun dalam keagamaan. Hal tersebut merupakan salah satu tanda bahwa nilai Pancasila bersifat ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Majemuk"
+    },
+    {
+     "kode": "B",
+     "teks": "Tunggal"
+    },
+    {
+     "kode": "C",
+     "teks": "Objektif"
+    },
+    {
+     "kode": "D",
+     "teks": "Subjektif"
+    },
+    {
+     "kode": "E",
+     "teks": "Kausatif"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "3. Salah satu maksud nilai Pancasila bersifat objektif adalah di mana nilai-nilai dalam Pancasila akan tetap ada sepanjang masa dalam kehidupan bangsa Indonesia, baik dalam adat istiadat, kebudayaan, kegiatan kenegaraan, maupun dalam keagamaan.\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-004",
+   "nomor": 4,
+   "kategori": "TWK",
+   "pertanyaan": "Sebagai paradigma pembangunan nasional berarti Pancasila menjadi dasar bagi segala aspek pembangunan serta meliputi asas-asas pembangunan nasional berikut, kecuali ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Demokrasi"
+    },
+    {
+     "kode": "B",
+     "teks": "Manfaat"
+    },
+    {
+     "kode": "C",
+     "teks": "Adil dan merata"
+    },
+    {
+     "kode": "D",
+     "teks": "Persatuan pembangunan"
+    },
+    {
+     "kode": "E",
+     "teks": "Kesadaran hukum"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "4. Asas pembangunan nasional meliputi:\n• Demokrasi\n• Usaha bersama dan kekeluargaan\n• Peri kemanusiaan dan keseimbangan\n• Adil dan merata\n• Manfaat\n• Kepercayaan diri\n• Kesadaran hukum\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-03-005",
+   "nomor": 5,
+   "kategori": "TWK",
+   "pertanyaan": "Sebagai sebuah ideologi terbuka, Pancasila memiliki nilai-nilai yang dapat berubah dan dinamis sesuai dengan keadaan dan perkembangan zaman. Nilai ini disebut dengan ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Nilai dasar"
+    },
+    {
+     "kode": "B",
+     "teks": "Nilai proletar"
+    },
+    {
+     "kode": "C",
+     "teks": "Nilai instrumental"
+    },
+    {
+     "kode": "D",
+     "teks": "Nilai dinamika"
+    },
+    {
+     "kode": "E",
+     "teks": "Nilai inovasi"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "5. Sebagai sebuah ideologi terbuka, nilai-nilai dasar Pancasila (cita-cita dan tujuan) tetap tidak boleh berubah. Yang boleh berubah mengikuti keadaan dan perkembangan zaman adalah nilai instrumentalnya (pengamalan).\n\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-006",
+   "nomor": 6,
+   "kategori": "TWK",
+   "pertanyaan": "Inti nilai-nilai Pancasila bersifat universal ini berarti ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Nilai-nilai Pancasila dibuat berdasarkan ideologi dari seluruh dunia"
+    },
+    {
+     "kode": "B",
+     "teks": "Nilai-nilai Pancasila dapat diterapkan dan digunakan juga oleh negara lain"
+    },
+    {
+     "kode": "C",
+     "teks": "Nilai-nilai Pancasila dibuat melampaui zamannya"
+    },
+    {
+     "kode": "D",
+     "teks": "Nilai-nilai Pancasila dibuat dengan mempertimbangkan kondisi dunia"
+    },
+    {
+     "kode": "E",
+     "teks": "Nilai-nilai Pancasila menjadi lambang perdamaian dunia"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "6. Pancasila bersifat universal karena nilai-nilai Pancasila dapat diterapkan dan digunakan juga oleh negara lain.\nJawaban: B"
+  },
+  {
+   "id": "prediksi-03-007",
+   "nomor": 7,
+   "kategori": "TWK",
+   "pertanyaan": "Dasar negara Pancasila merupakan hasil dari sidang BPUPKI. BPUPKI sendiri kemudian dibubarkan pada ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "11 Juli 1945"
+    },
+    {
+     "kode": "B",
+     "teks": "16 Juli 1945"
+    },
+    {
+     "kode": "C",
+     "teks": "27 Juli 1945"
+    },
+    {
+     "kode": "D",
+     "teks": "7 Agustus 1945"
+    },
+    {
+     "kode": "E",
+     "teks": "9 Agustus 1945"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "7. Pada 7 Agustus 1945, BPUPKI dibubarkan dan dibentuklah Dokuritsu Junbi Inkai (PPKI) dengan Ir. Soekarno sebagai ketua.\nJawaban: D"
+  },
+  {
+   "id": "prediksi-03-008",
+   "nomor": 8,
+   "kategori": "TWK",
+   "pertanyaan": "Persatuan, kekeluargaan, keseimbangan lahir batin, musyawarah, dan keadilan rakyat adalah dasar negara yang disampaikan oleh ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Supomo"
+    },
+    {
+     "kode": "B",
+     "teks": "Ir. Soekarno"
+    },
+    {
+     "kode": "C",
+     "teks": "M Yamin"
+    },
+    {
+     "kode": "D",
+     "teks": "Radjiman Wediodiningrat"
+    },
+    {
+     "kode": "E",
+     "teks": "Ahmad Subardjo"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "8. Tanggal 30 Mei 1945, Mr. Supomo menyampaikan Dasar Negara Indonesia Merdeka, yaitu:\n1) Persatuan\n2) Kekeluargaan\n3) Keseimbangan lahir dan batin\n4) Musyawarah\n5) Keadilan rakyat\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-03-009",
+   "nomor": 9,
+   "kategori": "TWK",
+   "pertanyaan": "Sila dalam Pancasila yang tidak mendasari, meliputi, dan menjiwai sila lainnya adalah sila ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pertama"
+    },
+    {
+     "kode": "B",
+     "teks": "Kedua"
+    },
+    {
+     "kode": "C",
+     "teks": "Ketiga"
+    },
+    {
+     "kode": "D",
+     "teks": "Keempat"
+    },
+    {
+     "kode": "E",
+     "teks": "Kelima"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "9. Pancasila memiliki susunan berupa hierarki piramidal, di mana sila-sila di depan sila lainnya mendasari, meliputi, dan menjiwai sila-sila di belakangnya. Ini berarti sila yang tidak mendasari, meliputi, dan menjiwai sila lainnya adalah sila terakhir, yaitu sila kelima.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-03-010",
+   "nomor": 10,
+   "kategori": "TWK",
+   "pertanyaan": "Dalam sejarah pemberlakuan konstitusi di Indonesia terjadi beberapa kali periode pemberlakuan konstitusi dengan periode terpendek adalah konstitusi ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "UUD 1945"
+    },
+    {
+     "kode": "B",
+     "teks": "Konstitusi RIS"
+    },
+    {
+     "kode": "C",
+     "teks": "UUDS 1950"
+    },
+    {
+     "kode": "D",
+     "teks": "Dekrit Presiden 1959"
+    },
+    {
+     "kode": "E",
+     "teks": "UUD 1945 Hasil Amandemen"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "10. Periode Konstitusi Republik Indonesia Serikat (RIS) tercatat sebagai periode pemberlakuan konstitusi yang paling singkat karena berlaku tidak sampai satu tahun (27 Desember 1949 – 17 Agustus\n1950).\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-03-011",
+   "nomor": 11,
+   "kategori": "TWK",
+   "pertanyaan": "Pemberian grasi, amnesti, abolisi, dan rehabilitasi oleh Presiden diatur secara lengkap dalam Undang-Undang Dasar 1945 Pasal ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "11"
+    },
+    {
+     "kode": "B",
+     "teks": "12"
+    },
+    {
+     "kode": "C",
+     "teks": "13"
+    },
+    {
+     "kode": "D",
+     "teks": "14"
+    },
+    {
+     "kode": "E",
+     "teks": "16"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "11. Pemberian grasi, amnesti, abolisi dan rehabilitasi oleh Presiden diatur dalam Pasal 14 ayat 1 dan 2 Undang-Undang Dasar 1945.\nJawaban: D"
+  },
+  {
+   "id": "prediksi-03-012",
+   "nomor": 12,
+   "kategori": "TWK",
+   "pertanyaan": "Jumlah ayat dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 setelah mengalami amandemen adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "16 ayat"
+    },
+    {
+     "kode": "B",
+     "teks": "45 ayat"
+    },
+    {
+     "kode": "C",
+     "teks": "65 ayat"
+    },
+    {
+     "kode": "D",
+     "teks": "170 ayat"
+    },
+    {
+     "kode": "E",
+     "teks": "194 ayat"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "12. Perubahan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang dilakukan mencakup 16 bab, 37 pasal, dan 194 ayat, 3 pasal aturan peralihan dan 2 pasal aturan tambahan.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-03-013",
+   "nomor": 13,
+   "kategori": "TWK",
+   "pertanyaan": "Pemilihan Umum Republik Indonesia pertama kali diselenggarakan pada masa periode konstitusi ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "UUD 1945"
+    },
+    {
+     "kode": "B",
+     "teks": "Konstitusi RIS"
+    },
+    {
+     "kode": "C",
+     "teks": "UUDS 1950"
+    },
+    {
+     "kode": "D",
+     "teks": "Dekrit Presiden 1959"
+    },
+    {
+     "kode": "E",
+     "teks": "UUD 1945 Hasil Amandemen"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "13. Pemilihan Umum Republik Indonesia pertama kali diselenggarakan pada tahun 1955, yang termasuk dalam periode konstitusi Undang-Undang Dasar Sementara 1950 (berlaku 17 Agustus 1950\n– 5 Juli 1959).\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-014",
+   "nomor": 14,
+   "kategori": "TWK",
+   "pertanyaan": "Presiden tidak dapat membekukan dan/ atau membubarkan Dewan Perwakilan Rakyat. Hal tersebut merupakan isi pasal UUD 1945 yang mengalami perubahan dalam amandemen UUD 1945 yang ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pertama dan kedua"
+    },
+    {
+     "kode": "B",
+     "teks": "Pertama"
+    },
+    {
+     "kode": "C",
+     "teks": "Kedua"
+    },
+    {
+     "kode": "D",
+     "teks": "Ketiga"
+    },
+    {
+     "kode": "E",
+     "teks": "Keempat"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "14. Hal tersebut merupakan isi Pasal 7C UUD 1945 hasil amandemen yang ketiga.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-03-015",
+   "nomor": 15,
+   "kategori": "TWK",
+   "pertanyaan": "Salah satu bab yang dihapus dalam Undang-Undang Dasar 1945 hasil amandemen adalah bab tentang ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Dewan Pertimbangan Agung"
+    },
+    {
+     "kode": "B",
+     "teks": "Badan Pemeriksaan Keuangan"
+    },
+    {
+     "kode": "C",
+     "teks": "Kementerian Negara"
+    },
+    {
+     "kode": "D",
+     "teks": "Kekuasaan Kehakiman"
+    },
+    {
+     "kode": "E",
+     "teks": "Hak Asasi Manusia"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "15. Bab IV dalam Undang-Undang Dasar 1945 yang berisi tentang Dewan Pertimbangan Agung dihapus melalui amandemen Undang-Undang Dasar 1945 keempat.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-03-016",
+   "nomor": 16,
+   "kategori": "TWK",
+   "pertanyaan": "Undang-Undang Dasar 1945 atau Konstitusi Negara Republik Indonesia untuk pertama kalinya disahkan dan ditetapkan oleh ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "BPUPKI"
+    },
+    {
+     "kode": "B",
+     "teks": "Panitia Sembilan"
+    },
+    {
+     "kode": "C",
+     "teks": "PPKI"
+    },
+    {
+     "kode": "D",
+     "teks": "KNPI"
+    },
+    {
+     "kode": "E",
+     "teks": "DPR"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "16. Undang-Undang Dasar 1945 disahkan dan ditetapkan oleh PPKI melalui sidang PPKI pertama pada 18 Agustus 1945.\n\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-017",
+   "nomor": 17,
+   "kategori": "TWK",
+   "pertanyaan": "Bineka Tunggal Ika seharusnya bersifat inklusif maksudnya ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengembangkan konsep baru dari unsur asli dengan unsur yang datang dari luar"
+    },
+    {
+     "kode": "B",
+     "teks": "Mayoritas tidak memaksakan\nkehendaknya pada minoritas"
+    },
+    {
+     "kode": "C",
+     "teks": "Adanya kebebasan beragama sesuai yang diyakininya"
+    },
+    {
+     "kode": "D",
+     "teks": "Persatuan adalah hal mutlak di tengah perbedaan"
+    },
+    {
+     "kode": "E",
+     "teks": "Perbedaan adalah hal mutlak di tengah persatuan"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "17. Konsep inklusif adalah mayoritas tidak memaksakan kehendaknya pada minoritas.\nJawaban: B"
+  },
+  {
+   "id": "prediksi-03-018",
+   "nomor": 18,
+   "kategori": "TWK",
+   "pertanyaan": "Bineka Tunggal Ika dilandasi oleh sifat-sifat di bawah ini, kecuali ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Saling percaya"
+    },
+    {
+     "kode": "B",
+     "teks": "Saling hormat"
+    },
+    {
+     "kode": "C",
+     "teks": "Saling cinta"
+    },
+    {
+     "kode": "D",
+     "teks": "Rukun"
+    },
+    {
+     "kode": "E",
+     "teks": "Eksklusif"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "18. Dalam Bineka Tunggal Ika harus bersifat saling percaya, saling hormat, saling cinta, rukun, dan bukan saling mendahulukan kepentingannya/eksklusif.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-03-019",
+   "nomor": 19,
+   "kategori": "TWK",
+   "pertanyaan": "Indonesia terdiri atas Zelfbesturende landschappen berarti ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Daerah-daerah swapraja"
+    },
+    {
+     "kode": "B",
+     "teks": "Kota dan setingkatnya"
+    },
+    {
+     "kode": "C",
+     "teks": "Desa dan setingkatnya"
+    },
+    {
+     "kode": "D",
+     "teks": "Daerah persemakmuran"
+    },
+    {
+     "kode": "E",
+     "teks": "Daerah bekas jajahan"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "19. N e g a r a  I n d o n e s i a  t e r d i r i  a t a s Zelfbesturende landschappen atau daerah-daerah swapraja.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-03-020",
+   "nomor": 20,
+   "kategori": "TWK",
+   "pertanyaan": "Dalam negara persatuan, bagaimana letak kepentingan individu?",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Kepentingan individu seimbang dengan kepentingan kolektif"
+    },
+    {
+     "kode": "B",
+     "teks": "Kepentingan individu diakomodir secara aktif"
+    },
+    {
+     "kode": "C",
+     "teks": "Kepentingan kelompok bersifat mutlak diakomodir"
+    },
+    {
+     "kode": "D",
+     "teks": "Kepentingan individu dan kelompok dibawah kepentingan negara"
+    },
+    {
+     "kode": "E",
+     "teks": "Kepentingan individu tidak bisa diakomodasi karena kepentingan kelompok lebih penting"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "20. Dalam negara persatuan kepentingan individu letaknya seimbang dengan kepentingan kolektif.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-03-021",
+   "nomor": 21,
+   "kategori": "TWK",
+   "pertanyaan": "Tentara Keamanan Rakyat merupakan cikal bakal dari TNI. Tokoh yang menjabat sebagai Kepala Staf Tentara Keamanan Rakyat pertama kali adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Urip Sumohardjo"
+    },
+    {
+     "kode": "B",
+     "teks": "Jenderal Soedirman"
+    },
+    {
+     "kode": "C",
+     "teks": "T.B. Simatupang"
+    },
+    {
+     "kode": "D",
+     "teks": "A. H. Nasution"
+    },
+    {
+     "kode": "E",
+     "teks": "Supriyadi"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "21. Tentara Keamanan Rakyat dibentuk 5 Oktober 1945 dengan Urip Sumohardjo ditunjuk sebagai Kepala Staf Tentara Keamanan Rakyat yang pertama.\nJawaban: A"
+  },
+  {
+   "id": "prediksi-03-022",
+   "nomor": 22,
+   "kategori": "TWK",
+   "pertanyaan": "Provinsi Papua Barat adalah salah satu provinsi yang lahir setelah era reformasi. Provinsi ini beribu kota di ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Raja Ampat"
+    },
+    {
+     "kode": "B",
+     "teks": "Sentani"
+    },
+    {
+     "kode": "C",
+     "teks": "Manokwari"
+    },
+    {
+     "kode": "D",
+     "teks": "Sorong"
+    },
+    {
+     "kode": "E",
+     "teks": "Kaimana"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "22. Provinsi Papua Barat beribu kota di Manokwari.\n\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-023",
+   "nomor": 23,
+   "kategori": "TWK",
+   "pertanyaan": "Provinsi berikut ini adalah provinsi yang lahir setelah era orde baru, kecuali ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Provinsi Kepulauan Bangka Belitung"
+    },
+    {
+     "kode": "B",
+     "teks": "Provinsi Gorontalo"
+    },
+    {
+     "kode": "C",
+     "teks": "Provinsi Banten"
+    },
+    {
+     "kode": "D",
+     "teks": "Provinsi Maluku Utara"
+    },
+    {
+     "kode": "E",
+     "teks": "Provinsi Riau"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "23. Provinsi Riau ditetapkan melalui keputusan Presiden RI pada tanggal 27 Februari tahun 1958, yang berarti sebelum era orde baru.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-03-024",
+   "nomor": 24,
+   "kategori": "TWK",
+   "pertanyaan": "Pada tanggal 19 Desember 1961, Presiden Soekarno mengumandangkan Tri Komando Rakyat (Trikora) sebagai Komando Pembebasan Irian Barat di kota ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Jakarta"
+    },
+    {
+     "kode": "B",
+     "teks": "Yogyakarta"
+    },
+    {
+     "kode": "C",
+     "teks": "Surabaya"
+    },
+    {
+     "kode": "D",
+     "teks": "Ambon"
+    },
+    {
+     "kode": "E",
+     "teks": "Jayapura"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "24. Pada tanggal 19 Desember 1961, Presiden Soekarno mengumumkan pelaksanaan Trikora di Alun-alun Utara Yogyakarta.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-03-025",
+   "nomor": 25,
+   "kategori": "TWK",
+   "pertanyaan": "Provinsi-provinsi di bawah ini merupakan provinsi yang terbentuk pada masa awal kemerdekaan Republik Indonesia, kecuali ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Sumatra"
+    },
+    {
+     "kode": "B",
+     "teks": "DKI Jakarta"
+    },
+    {
+     "kode": "C",
+     "teks": "Jawa Tengah"
+    },
+    {
+     "kode": "D",
+     "teks": "Maluku"
+    },
+    {
+     "kode": "E",
+     "teks": "Sunda Kecil"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "25. 8 provinsi pada awal kemerdekaan Republik Indonesia adalah:\n• Sumatra\n• Jawa Barat\n• Jawa Tengah\n• Jawa Timur\n• Sunda Kecil\n• Maluku\n• Sulawesi (Celebes)\n• Kalimantan (Borneo)\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-03-026",
+   "nomor": 26,
+   "kategori": "TWK",
+   "pertanyaan": "Sidang BPUPKI yang kedua dimulai pada tanggal ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "29 Mei 1945"
+    },
+    {
+     "kode": "B",
+     "teks": "4 Juni 1945"
+    },
+    {
+     "kode": "C",
+     "teks": "22 Juni 1945"
+    },
+    {
+     "kode": "D",
+     "teks": "10 Juli 1945"
+    },
+    {
+     "kode": "E",
+     "teks": "14 Juli 1945"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "26. Pada tanggal 10 Juli 1945 dimulai sidang BPUPKI II. Sidang ini membahas rancangan Undang-Undang Dasar (UUD).\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-03-027",
+   "nomor": 27,
+   "kategori": "TWK",
+   "pertanyaan": "Perhatikan teks berikut!\nDani memiliki pabrik konveksi. Pabrik konveksi Dani mencoba memproduksi kaus anak-anak. Kaus yang diproduksi adalah kaus dengan desain gambar Shaun The Sheep. Kaus dari pabrik Dani dijual dengan harga relatif murah dengan sasaran konsumen masyarakat Bandung dan sekitarnya. Ternyata kaus tersebut laku keras sehingga pabrik milik Hamdani mendapat keuntungan besar. Berdasarkan pengalaman ini, Hamdani ingin mengembangkan usahanya di kota-kota besar seperti di Semarang, Surabaya, dan Yogyakarta.\nKesimpulan yang tepat untuk melengkapi paragraf analogi di atas adalah ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Produksi kaus Dani disukai banyak konsumen dari berbagai kalangan."
+    },
+    {
+     "kode": "B",
+     "teks": "Pabrik kaus Dani meraup keuntungan yang cukup besar."
+    },
+    {
+     "kode": "C",
+     "teks": "Dani sangat senang usaha kausnya berhasil."
+    },
+    {
+     "kode": "D",
+     "teks": "Dani beranggapan bahwa produknya pasti akan laku keras."
+    },
+    {
+     "kode": "E",
+     "teks": "Harga kaus produksi pabrik Dani terjangkau semua orang."
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "27. Paragraf analogi adalah paragraf perbandingan dengan membandingkan dua objek yang berbeda kemudian dicari kesamaan dari dua objek tersebut dalam sebuah kesimpulan. Kesimpulan yang tepat untuk melengkapi paragraf analogi di atas adalah Harga kaus produksi pabrik Dani terjangkau semua orang.\nJawaban: E"
+  },
+  {
+   "id": "prediksi-03-028",
+   "nomor": 28,
+   "kategori": "TWK",
+   "pertanyaan": "Seorang pasien rumah sakit jiwa ketangkep oleh warga setelah kabur semalam. Pasien berkelamin laki-laki itu mengalami stres dan mengigau dirinya terganggu oleh keberadaan jin-jin yang ada di sekitarnya. Kata beragam nonformal yang ada pada teks, yaitu ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "ketangkap"
+    },
+    {
+     "kode": "B",
+     "teks": "kabur"
+    },
+    {
+     "kode": "C",
+     "teks": "semalam"
+    },
+    {
+     "kode": "D",
+     "teks": "stres"
+    },
+    {
+     "kode": "E",
+     "teks": "mengigau"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "28. Kata beragam nonformal yang ada pada teks, yaitu ketangkep.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-03-029",
+   "nomor": 29,
+   "kategori": "TWK",
+   "pertanyaan": "Kalimat berikut mengandung kata tidak baku, yaitu ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Risiko yang ditanggungnya tidak main-main."
+    },
+    {
+     "kode": "B",
+     "teks": "Tidak terasa, utang Pak Jamal kepada Pak Hery sudah mencapai 20 juta."
+    },
+    {
+     "kode": "C",
+     "teks": "Bukan sekedar makanan, oleh-oleh yang terbuat dari sagu tersebut dipercaya dapat membawa berkah."
+    },
+    {
+     "kode": "D",
+     "teks": "Karyawan yang andal adalah\nkaryawan yang dapat menyelesaikan tugas sesuai dengan seharusnya."
+    },
+    {
+     "kode": "E",
+     "teks": "I m b a u a n  p e m e r i n t a h  u n t u k mengenakan masker masih banyak yang melanggaranya."
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "29. Kalimat berikut mengandung kata tidak baku, yaitu Bukan sekedar makanan, oleh-oleh yang terbuat dari sagu tersebut dipercaya dapat membawa berkah, yang baku adalah sekadar.\n\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-030",
+   "nomor": 30,
+   "kategori": "TWK",
+   "pertanyaan": "Manakah kalimat di bawah ini yang mengandung kelas kata numeralia?",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Berbagai pernak-pernik dibelinya untuk menghias pesta ulang tahun anaknya."
+    },
+    {
+     "kode": "B",
+     "teks": "Tanaman padi semakin berisi semakin menunduk, penuh kerendahan hati."
+    },
+    {
+     "kode": "C",
+     "teks": "Pasangkan sabuk pengaman untuk keselamatan berkendara."
+    },
+    {
+     "kode": "D",
+     "teks": "Deru ombak mengiring imajinasi Sarwoto ke dalam dunia ide."
+    },
+    {
+     "kode": "E",
+     "teks": "Rumahku dan rumah tetangga\nterdekat dipisahkan kebun bambu."
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "30. Numeralia adalah kata yang menunjukkan bilangan atau kuantitas. Kalimat yang mengandung kelas kata numeralia adalah Berbagai pernak-pernik dibelinya untuk menghias pesta ulang tahun anaknya.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-03-031",
+   "nomor": 31,
+   "kategori": "TIU",
+   "pertanyaan": "FLUTE : TIUP = ... : ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Dengar : Musik"
+    },
+    {
+     "kode": "B",
+     "teks": "Harpa : Petik"
+    },
+    {
+     "kode": "C",
+     "teks": "Senar : Gitar"
+    },
+    {
+     "kode": "D",
+     "teks": "Betot : Bass"
+    },
+    {
+     "kode": "E",
+     "teks": "Perkusi : Konga"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "31. Cara memainkan alat musik FLUTE adalah DITIUP. Cara memainkan alat musik HARPA adalah dengan cara DIPETIK.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-03-032",
+   "nomor": 32,
+   "kategori": "TIU",
+   "pertanyaan": "PADI : SEBULIR = ... : ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pasir : Sebutir"
+    },
+    {
+     "kode": "B",
+     "teks": "Kayu : Segenggam"
+    },
+    {
+     "kode": "C",
+     "teks": "Darah : Segumpal"
+    },
+    {
+     "kode": "D",
+     "teks": "Segenggam : Beras"
+    },
+    {
+     "kode": "E",
+     "teks": "Selembar : Daun"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "32. Kata bantu untuk menyebut PADI adalah SEBULIR. Kata bantu untuk menyebut DARAH adalah SEGUMPAL.\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-033",
+   "nomor": 33,
+   "kategori": "TIU",
+   "pertanyaan": "PENSIL : TULIS = ... : ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Potong : Gunting"
+    },
+    {
+     "kode": "B",
+     "teks": "Lukis : Kanvas"
+    },
+    {
+     "kode": "C",
+     "teks": "Buku : Abjad"
+    },
+    {
+     "kode": "D",
+     "teks": "Pisau : Iris"
+    },
+    {
+     "kode": "E",
+     "teks": "Gambar : Warna"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "33. PENSIL merupakan alat yang digunakan untuk MENULIS. PISAU merupakan alat yang digunakan untuk MENGIRIS.\nJawaban: D"
+  },
+  {
+   "id": "prediksi-03-034",
+   "nomor": 34,
+   "kategori": "TIU",
+   "pertanyaan": "AKAR : TUMBUHAN = ... : ...",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Vena : Sirkulasi"
+    },
+    {
+     "kode": "B",
+     "teks": "Sirkuit : Balap"
+    },
+    {
+     "kode": "C",
+     "teks": "Lebah : Sengat"
+    },
+    {
+     "kode": "D",
+     "teks": "Jantung : Darah"
+    },
+    {
+     "kode": "E",
+     "teks": "Api : Panas"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "34. AKAR merupakan salah satu bagian dari TUMBUHAN. VENA merupakan salah satu bagian dari sistem SIRKULASI.\n\nJawaban: A"
+  },
+  {
+   "id": "prediksi-03-035",
+   "nomor": 35,
+   "kategori": "TIU",
+   "pertanyaan": "Semua pegawai mendapat gaji pokok. Sebagian pegawai mendapat bonus penghasilan. Kesimpulannya ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Semua pegawai tidak mendapat gaji pokok dan bonus penghasilan"
+    },
+    {
+     "kode": "B",
+     "teks": "Semua pegawai mendapat gaji pokok dan bonus penghasilan"
+    },
+    {
+     "kode": "C",
+     "teks": "Sebagian pegawai mendapat gaji pokok dan bonus penghasilan"
+    },
+    {
+     "kode": "D",
+     "teks": "Pegawai yang diberi gaji pokok pasti mendapat bonus penghasilan"
+    },
+    {
+     "kode": "E",
+     "teks": "Sebagian pegawai mendapat bonus penghasilan saja"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "35. Diketahui premis:\n• Semua pegawai mendapat gaji pokok.\n• Sebagian pegawai mendapat bonus penghasilan.\nSalah satu premis partikular maka kesimpulan pasti partikular. Yang mungkin pilihan C dan E. Kesimpulan yang tepat adalah sebagian pegawai mendapat gaji pokok dan bonus penghasilan.\n\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-036",
+   "nomor": 36,
+   "kategori": "TIU",
+   "pertanyaan": "Semua pasangan yang menikah di KUA adalah pasangan sah. Pasangan yang sah pasti memiliki buku nikah. Rina dan Budi mempunyai buku nikah. Kesimpulannya ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Rina dan Budi tidak menikah"
+    },
+    {
+     "kode": "B",
+     "teks": "Buku nikah Rina dan Budi palsu"
+    },
+    {
+     "kode": "C",
+     "teks": "Rina dan Budi menikah di KUA"
+    },
+    {
+     "kode": "D",
+     "teks": "Rina dan Budi pasangan yang tidak sah"
+    },
+    {
+     "kode": "E",
+     "teks": "Budi dan Rina belum tentu sah"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "36. Diketahui premis:\n1. Semua pasangan yang menikah di KUA adalah pasangan sah.\n2. Pasangan yang sah pasti memiliki buku nikah.\n3. Rina dan Budi mempunyai buku nikah. Dari premis 1 dan 2 menghasilkan:\n4. Semua pasangan yang menikah di KUA pasti memiliki buku nikah. Dari premis 3 dan 4, diperoleh kesimpulan Rina dan Budi menikah di KUA.\nJawaban: C"
+  },
+  {
+   "id": "prediksi-03-037",
+   "nomor": 37,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-037-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "37. Karena semua pemilik mobil harus mempunya surat izin mengemudi dan Lantip memiliki 2 mobil mewah maka Lantip harus memiliki surat izin mengemudi.\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-037-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-038",
+   "nomor": 38,
+   "kategori": "TIU",
+   "pertanyaan": "Kendaraan roda dua dan bermesin boleh memasuki tol. Sementara kereta kuda beroda dua. Kesimpulannya ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Tidak ada kesimpulan"
+    },
+    {
+     "kode": "B",
+     "teks": "Kereta kuda harus masuk jalan tol"
+    },
+    {
+     "kode": "C",
+     "teks": "Kereta kuda boleh masuk jalan tol"
+    },
+    {
+     "kode": "D",
+     "teks": "Kereta kuda dilarang masuk jalan tol"
+    },
+    {
+     "kode": "E",
+     "teks": "Semua salah"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "38. Diketahui:\n• Kendaraan roda dua dan bermesin boleh memasuki tol\n• Sementara kereta kuda beroda dua. Karena kereta kuda beroda dua tetapi tidak bermesin maka kereta kuda dilarang masuk jalan tol.\nJawaban: D"
+  },
+  {
+   "id": "prediksi-03-039",
+   "nomor": 39,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-039-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "39. Diketahui premis:\n• Semua balita mendapat imunisasi.\n• Beberapa balita mendapat vitamin. Salah satu premis partikular maka kesimpulan pasti partikular. Yang mungkin pilihan C dan D. Kesimpulan yang tepat adalah beberapa balita mendapat imunisasi dan vitamin.\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-039-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-040",
+   "nomor": 40,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-039-bacaan-1.png",
+    "soal/prediksi-03-040-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Cika lebih tua dari Endang"
+    },
+    {
+     "kode": "B",
+     "teks": "Anton lebih tua dari Endang"
+    },
+    {
+     "kode": "C",
+     "teks": "Endang lebih tua dari Anton"
+    },
+    {
+     "kode": "D",
+     "teks": "Endang lebih tua dari Bowo"
+    },
+    {
+     "kode": "E",
+     "teks": "Cika sama dengan Endang"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "40. Diketahui pernyataan utama:\n• Anton lebih tua daripada Cika maka Anton > Cika\n• Bowo lebih muda daripada Desti maka Bowo < Desti atau Desti > Bowo Dari soal\nEndang lebih tua dari Desti maka Endang > Desti\nSehingga:\nEndang > Desti > Bowo\nTidak ada hubungan Endang dengan Anton dan Cika sehingga jawaban A, B, C, dan E salah. Jawaban yang benar adalah Endang lebih tua dari Bowo.\n\nJawaban: D"
+  },
+  {
+   "id": "prediksi-03-041",
+   "nomor": 41,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-039-bacaan-1.png",
+    "soal/prediksi-03-041-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Cika lebih muda daripada Desti"
+    },
+    {
+     "kode": "B",
+     "teks": "Desti lebih muda daripada Cika"
+    },
+    {
+     "kode": "C",
+     "teks": "Anton usianya sama dengan Desti"
+    },
+    {
+     "kode": "D",
+     "teks": "Desti lebih tua daripada Anton"
+    },
+    {
+     "kode": "E",
+     "teks": "Anton lebih tua daripada Bowo"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "41. Dari soal:\nBowo lebih muda daripada Cika maka Bowo < Cika atau Cika > Bowo sehingga Anton > Cika > Bowo tetapi Anton dan Cika tidak dapat dibandingkan dengan Desti (Jawaban A, B, C, dan D salah). Jadi, jawaban yang benar adalah Anton lebih tua dari Bowo.\n\nJawaban: E"
+  },
+  {
+   "id": "prediksi-03-042",
+   "nomor": 42,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-039-bacaan-1.png",
+    "soal/prediksi-03-042-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Anton lebih tua dari Anji"
+    },
+    {
+     "kode": "B",
+     "teks": "Anji lebih tua dari Bowo"
+    },
+    {
+     "kode": "C",
+     "teks": "Anji sama dengan Bowo"
+    },
+    {
+     "kode": "D",
+     "teks": "Desti lebih tua dari Anji"
+    },
+    {
+     "kode": "E",
+     "teks": "Anji lebih tua dari Anton"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "42. Dari soal:\nAnji lebih tua daripada Meli, Dinar, dan Desti.\nAnji > Meli, Dinar, Desti.\nAnji > Desti > Bowo tetapi Anji tidak dapat dibandingkan dengan Anton dan Cika. (Jawaban A dan E salah)\nJawaban yang benar:\nAnji lebih tua dari Desti.\nAnji lebih tua dari Bowo.\n\nJawaban: B"
+  },
+  {
+   "id": "prediksi-03-043",
+   "nomor": 43,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-043-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "43. Diketahui:\nMobil 1 > Mobil 2\nMobil 3 > Mobil 2  +\nMobil 1 + Mobil 3 > 2 × Mobil 2 Mobil 1 + Mobil 3\n> Mobil 2\n2\nJadi, rata-rata harga mobil 1 dan 3 pasti lebih besar dari harga mobil 2.\nJawaban: A",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-043-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-044",
+   "nomor": 44,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-044-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "44. Misalkan gaji Pak Gito adalah X maka:\nGaji Pak Maryadi = X + Rp300.000,00\nGaji Pak Agus = X\n3\nBerapapun besar gaji Pak Gito: Gaji Pak Gito < Gaji Pak Maryadi Gaji Pak Agus < Gaji Pak Gito Jadi,\nGaji Pak Agus < Gaji Pak Gito < Gaji Pak Maryadi\nJadi, gaji Pak Maryadi selalu lebih besar dari gaji Pak Agus.\n\nJawaban: E",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-044-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-045",
+   "nomor": 45,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-045-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "45. 30, 31, …, …, 40, 45\nMemiliki pola:\n+1   +2   +3   +4   +5\n30 31 33 36 40 45\nAngka yang dicari =  31 + 2 = 33\n33 + 3 = 36\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-045-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-046",
+   "nomor": 46,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-046-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "46. 6, …, 29, 174, …, 1002, 995 Memiliki pola:\n×6   –7   ×6   –7   ×6   –7\n36 29 174 167 1002  995\n6\nAngka yang dicari =  6 × 6 = 36\n174 – 7 = 167\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-046-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-047",
+   "nomor": 47,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-047-1.png",
+    "soal/prediksi-03-047-2.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "47. 29, 66, 127, 218,…\nMemiliki pola:\n2 + 33\n2 + 43\n2 + 53\n2 + 63\n2 + 73\n29      66       127        218         345\nAngka yang dicari =  2  + 7³ = 345\n\nJawaban: E",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-047-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-048",
+   "nomor": 48,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-048-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "48. Lakukan operasi di dalam kurung terlebih dahulu.\n1,69\n(1,69 : 13) × 1,3 = 10\n×\n1,3\n= 0,169\n13\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-048-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-049",
+   "nomor": 49,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-049-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "49. Lakukan operasi perkalian terlebih dahulu.\nINGAT: Negatif dikali negatif hasilnya positif\n(– 34 × (–22)) – (–2.020)\n= 748 + 2.020\n= 2768\n\nJawaban: A",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-049-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-050",
+   "nomor": 50,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-050-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "50. Diketahui: rata-rata dari 2, 3, x, dan y adalah 5 maka:\n2\n+\n3\n+\nx\n+\ny\n=\n5\n4\n5\n+\nx\n+\ny\n=\n20\nx\n+\ny\n=\n15\nRata-rata dari 4, 5, 6, x, dan y adalah:\n+\n+\n+\n+\n+\n+\n+\n4\n5\n6\n(x\ny)\n4\n5\n6\n15\n=\n5\n5\n30\n=\n5\n=\n6\n\nJawaban: D\n=\n2\n⇒\n×\n\n=",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-050-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-051",
+   "nomor": 51,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-051-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "51. Diketahui:\nLuas\n120 cm\np\n120\nPanjangnya (p) bertambah 25% dan lebarnya () berkurang 20% maka luasnya menjadi:\n(\n) (\n)\n+\n×\n\n−\n\np\n25%p\n20%\n(\n) (\n)\n=\n125%p\n×\n80%\n\n125\n80\n=\n×\n\np\n100\n100\n5\n4\n=\n×\n\np\n4\n5\n20\n=\n×\n×\n\np\n20\n20\n=\n×\n120\n20\n=\n120 cm\n2\nJadi, luasnya tetap.\nJawaban: C",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-051-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-052",
+   "nomor": 52,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-052-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "A",
+   "pembahasan": "52. Diketahui:\nBanyak bagian = 8\nBanyak seksi = 10-16\nBanyak pegawai/ seksi = 40-60\nBanyak juru tulis = 10% dari pegawai\nJumlah minimum juru tulis pada setiap bagian adalah:\n= batas bawah seksi  batas bawah\npegawai  10%\n= 10  40  10%\n= 40 juru tulis\n\nJawaban: A",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-052-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-053",
+   "nomor": 53,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-053-1.png",
+    "soal/prediksi-03-053-2.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "53. Misalkan:\nUsia Rudi sekarang = a\nUsia Marlena sekarang = b\n• Sepuluh tahun yang lalu Rudi adalah sepertiga dari usianya sekarang maka:\n= 1\na – 10\na\n3\na – 1\na = 10\n3\n2\na = 10\n3\na = 15\nUsia Rudi sekarang = 15 tahun.\n• Lima belas tahun yang akan datang perbandingan antara usia Marlena dan usia Rudi adalah 3: 5.\nUsia Rudi 15 tahun mendatang adalah\n= 15 + 15 = 30 tahun\n+\nb\n15\n3\n=\n+\na\n15\n5\nb\n+\n15\n3\n=\n+\n15\n15\n5\nb + 15 = 3\n5 x 30 = 18\nb = 18 – 15 = 3 tahun\nJadi, usia Marlena 5 tahun yang akan datang adalah:\nb + 5 = 3 + 5 = 8 tahun\nJawaban: E",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-053-1.png",
+    "soal/pembahasan-prediksi-03-053-2.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-054",
+   "nomor": 54,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-054-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "66 cm2"
+    },
+    {
+     "kode": "B",
+     "teks": "64 cm2"
+    },
+    {
+     "kode": "C",
+     "teks": "62 cm2"
+    },
+    {
+     "kode": "D",
+     "teks": "60 cm2"
+    },
+    {
+     "kode": "E",
+     "teks": "58 cm2"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "54. Perhatikan gambar berikut.\n4 cm\n8 cm\n4 cm\n8 cm\n4 cm\n4 cm\n4 cm\n8 cm\nINGAT kembali rumus persegi dan rumus segitiga.\nLuas Persegi = sisi × sisi\nLuas Segitiga = ½ × alas × tinggi\nLuas daerah yang diarsir adalah\n= luas bangun – luas putih\n= ((8 × 8) + (4 × 4)) – (8 × 4 : 2)\n= (64 + 16) – 16\n= 64\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-054-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-055",
+   "nomor": 55,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-055-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "C",
+   "pembahasan": "55. Diketahui: penyebut > pembilang Misalkan bilangan tersebut:  a dengan b > a\nb\nDari soal:\nb – a = 13 atau a = b – 13\na + b = 67\nDicari penyebut = b.\nSubstitusi (i) ke (ii) maka\nb – 13 + b = 67\n2b = 80\nb = 40\nDapat juga menjawab dengan logika.\n•\n67\nagar a + b = 67, maka bilangan\nkedua 0, namun tidak memenuhi\nsyarat b – a = 13\n•\n54\nagar a + b = 67, maka bilangan\nkedua 13, namun tidak memenuhi\nsyarat b – a = 13\n•\n40\nagar a + b = 67, maka bilangan\nkedua 27, dan memenuhi syarat b – a = 13\n\nJawaban: C",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-055-1.png",
+    "soal/pembahasan-prediksi-03-055-2.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-056",
+   "nomor": 56,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-056-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "56. Data yang diurutkan:\n4.192, 4.360, 4.442, 4.792, 4.798, 4.998,\n5.534\nTidak ada satu pun nilai data yang sering muncul sehingga data tersebut tidak memiliki modus.\nMedian = nilai tengah = 4.792\nRata-rata = jumlah data\n= 33.116\n≈ 4.731\n7\n7\nJadi, rata-rata < median.\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-056-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-057",
+   "nomor": 57,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-057-1.png",
+    "soal/prediksi-03-057-2.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "57. Ingat:\n30 = 1\n31 = 3\n32 = 9\n33 = 27\n34 = 81\n35 = 243\n36 = 729\n…\ndst\nMemiliki periode setiap kelipatan 4. 100 dapat diubah ke bentuk 100\n= (4 × 25) + 0\nMaka, angka satuan 3100 sama dengan 1.\n3100 = ....1\nJadi, sisa dari 3100 dibagi 5 adalah 1.\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-057-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-058",
+   "nomor": 58,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-058-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "58. Diketahui:\nKecepatan Ade\n×\n12 lusin\n12 12 potong\n=\n=\n18 hari\n18 hari\n= 8 potong/hari\nKecepatan Tenti\n23\n×\n12 lusin\n12 12 potong\n=\n=\n24 hari\n24 hari\n= 6 potong/hari\nKecepatan gabungan = 8 + 6\n= 14 potong/hari\nJadi, selama 6 hari jaket yang berhasil diproduksi adalah\n= 6 hari × 14 potong/hari\n= 84 potong\nJawaban: E",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-058-1.png",
+    "soal/pembahasan-prediksi-03-058-2.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-059",
+   "nomor": 59,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-059-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "D",
+   "pembahasan": "59. Perhatikan pembahasan berikut.\nFlip vertikal\nFlip vertikal\n3\n2\n2\n1\n3\n=\n1\n1\n1\n3\n3\n2\n2\n1. Warna tidak berubah\n2. Warna berubah\n3. Jumlah sisi bertambah 1 dan berubah warna.\n\nJawaban: D",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-059-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-060",
+   "nomor": 60,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-060-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "60. Perhatikan pembahasan berikut.\n1\n1\n1\n1\n=\n2\n2\n2\n2\n3\n3\n3\n3\n1. Warna berubah\n2. Warna tidak berubah\n3. Warna tidak berubah tetapi bertambah satu bangun yang sama lebih kecil.\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-060-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-061",
+   "nomor": 61,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-061-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "E",
+   "pembahasan": "61. Perhatikan pembahasan berikut.\nBerotasi 90°\nBerotasi 90°\nberlawanan arah\nberlawanan arah\njarum jam.\njarum jam.\n=\nSetiap sisi bertambah garis.\n\nJawaban: E",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-061-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-062",
+   "nomor": 62,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-062-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "62. Perhatikan pembahasan berikut. Jumlah sisi bangun di luar\nbertambah 1.\nJumlah ujung runcing dalam bertambah 1, dan warna selalu berganti selang-seling.\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-062-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-063",
+   "nomor": 63,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-063-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "63 Perhatikan pembahasan berikut.\nJumlahnya selalu\nbertambah 1.\nBergeser 1\nBergeser 1 langkah\nlangkah searah\nsearah jarum jam, namun\njarum jam.\ntertutup oleh persegi hitam\nyang lebih besar.\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-063-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-064",
+   "nomor": 64,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-064-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "64. Perhatikan pembahasan berikut.\nEllips hitam\nEllips putih\nSegitiga\nSegi\nSegi\nempat\nlima\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-064-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-065",
+   "nomor": 65,
+   "kategori": "TIU",
+   "pertanyaan": "",
+   "gambar": [
+    "soal/prediksi-03-065-1.png"
+   ],
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Pilihan A"
+    },
+    {
+     "kode": "B",
+     "teks": "Pilihan B"
+    },
+    {
+     "kode": "C",
+     "teks": "Pilihan C"
+    },
+    {
+     "kode": "D",
+     "teks": "Pilihan D"
+    },
+    {
+     "kode": "E",
+     "teks": "Pilihan E"
+    }
+   ],
+   "kunci": "B",
+   "pembahasan": "65. Perhatikan pembahasan berikut.\nPosisi\ntetap\nPosisi bergeser 1 langkah\nberlawanan arah jarum jam.\nPosisi bergeser 1 langkah\nsearah jarum jam.\n\nJawaban: B",
+   "pembahasanGambar": [
+    "soal/pembahasan-prediksi-03-065-1.png"
+   ]
+  },
+  {
+   "id": "prediksi-03-066",
+   "nomor": 66,
+   "kategori": "TKP",
+   "pertanyaan": "Sebagai seorang dokter saya membuka praktik mandiri setiap sore hari. Hari ini saya dan suami akan merayakan hari pernikahan kami dengan mengundang teman-teman dekat sehingga saya berencana untuk menutup praktik lebih awal. Saat saya sedang bersiap untuk pergi datang seorang pasien yang datang berobat, padahal suami sudah datang menjemput. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menanganinya terlebih dahulu sambil berharap semoga tidak ada pasien lagi yang datang",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Merekomendasikannya untuk pergi ke rekan sejawat yang masih praktek pada malam hari",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Memeriksanya dengan cepat dan memberinya resep untuk ditebus di apotek",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Memintanya untuk datang lagi keesokan harinya karena saya sudah ditunggu oleh tamu undangan",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Meminta asisten untuk memeriksanya dan menyampaikan hasil pemeriksaan kepada saya",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-067",
+   "nomor": 67,
+   "kategori": "TKP",
+   "pertanyaan": "Karena kelangkaan barang di pasaran, gula pasir yang saya jual menjadi rebutan oleh banyak orang pagi ini. Saat saya sedang melayani antrean pembeli, datang pembeli baru yang bersedia membeli seluruh stok gula pasir yang saya miliki dengan harga di atas harga pasar. Yang saya lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memberinya kuota tertentu supaya pembeli lain yang membutuhkan masih bisa membeli gula pasir",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Segera menutup pelayanan antrean dan menjual seluruh stok gula pasir",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Memintanya masuk ke dalam antrean dan akan melayaninya sesuai antrean",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Tidak menjual seluruh stok gula pasir kepadanya karena takut jika dia merupakan seorang penimbun barang",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Memberikan kuota untuk antrean pembeli sehingga masih banyak stok tersisa untuk dijual dengan harga tinggi",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-068",
+   "nomor": 68,
+   "kategori": "TKP",
+   "pertanyaan": "Seorang pelanggan bengkel datang dan memberikan komplain terhadap hasil cat pada mobilnya. Saya melihat ada beberapa bagian yang tidak di cat dengan baik, dan untuk memperbaikinya secara sempurna harus dilakukan cat ulang. Yang akan saya lakukan adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menyalahkan pelanggan karena tidak memeriksa keadaan mobilnya sebelum dibawa keluar dari bengkel",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Memberikan pelayanan cat ulang dengan memberikan potongan separuh harga",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta pelanggan untuk membeli cat baru dan membebaskan dari biaya pengecatan",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Menawarkan kepada pelanggan untuk mengecat ulang hanya pada bagian-bagian yang kurang",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Memberikan potongan separuh harga untuk harga cat, dan membebaskan pelanggan dari biaya pengecatan",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-069",
+   "nomor": 69,
+   "kategori": "TKP",
+   "pertanyaan": "Anda bekerja sebagai seorang pengantar makanan untuk sebuah restoran terkenal di kota Anda. Suatu hari saat Anda mengantarkan pesanan makanan, pemesan makanan ternyata sedang keluar, dan tidak ada orang di rumah tersebut. Anda akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Berusaha menghubunginya dan akan menanyakan tentang apa yang harus saya lakukan terhadap pesanan makanannya",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Menitipkan pesanan makanan\nkepada tetangga sebelah rumahnya dan memintanya untuk memberikan kepada pemesan makanan",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Menghubungi kantor mengatakan bahwa alamat pengantaran sedang kosong dan meminta instruksi lanjutan",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Akan kembali ke restoran terlebih dahulu dan akan kembali lagi ke rumah tersebut setelah pemesan kembali pulang",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Akan mengantarkan pesanan\nmakanan yang lain terlebih dahulu dan akan kembali lagi ke rumah tersebut setelahnya",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-070",
+   "nomor": 70,
+   "kategori": "TKP",
+   "pertanyaan": "Saya bekerja sebagai pelayan di sebuah restoran cepat saji yang sangat terkenal di kota saya. Suatu hari saat saya sedang menjelaskan menu-menu yang tersedia, sang pembeli tidak memperhatikan saya karena asyik bermain dengan handphonenya. Saat saya sudah selesai menjelaskan dan menanyakan pesanannya, dia meminta saya untuk mengulangi penjelasan tersebut. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Merasa kesal dan memberinya daftar menu supaya dia bisa membacanya sendiri",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Menjelaskan ulang dan memintanya untuk tidak bermain handphone saat saya menjelaskan ulang",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Menjelaskan kembali dengan wajah bersungut-sungut karena merasa tidak diperhatikan",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Tidak mempedulikannya dan\nmelanjutkan pelayanan pada antrean pembeli berikutnya",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Menyalahkannya karena bermain handphone saat saya menjelaskannya, namun tetap kembali menjelaskannya",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-071",
+   "nomor": 71,
+   "kategori": "TKP",
+   "pertanyaan": "Bekerja sebagai desainer grafis membuat saya harus tertib dengan deadline karena banyak pekerjaan yang sudah menanti setelahnya. Suatu saat saya mendapatkan klien baru yang cukup rewel dan meminta saya untuk kembali merevisi desain pesanan yang sudah diterimanya seminggu yang lalu. Padahal desain tersebut sudah dibuat berdasarkan permintaannya dan melewati beberapa kali revisi. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memberinya satu kali lagi kesempatan revisi dan memintanya untuk memikirkan dengan baik permintaannya",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Bersikap tegas dan menolak untuk melakukan revisi karena banyak pekerjaan lain yang harus dikerjakan",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Memberinya satu kali lagi kesempatan revisi dengan pengerjaan yang sangat singkat dan tidak akan menerima revisi lagi",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Memberinya satu kali lagi kesempatan revisi dengan memberikan biaya tambahan atas permintaan tersebut",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Menerima permintaan revisi dengan syarat saya kerjakan di sela-sela kesibukan dan tanpa deadline ketat",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-072",
+   "nomor": 72,
+   "kategori": "TKP",
+   "pertanyaan": "Usaha katering yang saya jalani berkembang dengan sangat pesat karena memiliki menu yang unik dan enak yang tidak ditemukan di tempat lain. Suatu pagi saat saya sedang menyelesaikan pesanan yang akan dikirim sore ini, si pemesan menghubungi dan ingin menambah pesanan sebanyak seratus paket lagi. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menolak dengan halus karena\npesanan datang terlalu mendadak dan tidak ada waktu untuk membuatnya",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Mencoba mengejar pesanan\ntambahan walaupun tidak bisa memenuhi sebanyak seratus paket",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Menyanggupi pesanan tambahan dengan syarat adanya tambahan sedikit waktu dari waktu pengiriman awal",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Berusaha memenuhi pesanan tambahan dengan bekerja sama dengan pengusaha katering lain",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Melihat situasi dan kondisi tim produksi sebelum menyetujui pesanan tambahan tersebut",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-073",
+   "nomor": 73,
+   "kategori": "TKP",
+   "pertanyaan": "Saat sedang merancang sebuah produk baru, seorang relasi datang dan memberikan saran-saran tentang produk tersebut yang diharapkannya dapat mendongkrak penjualan produk di pasaran. Hal yang akan saya lakukan terkait saran-saran tersebut adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menerimanya karena relasi tersebut lebih berpengalaman melihat dan memahami keinginan pasar",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Menerimanya selama itu tidak mengubah secara drastis konsep rancangan yang sudah ada",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Menerimanya karena tujuan yang ingin dicapai adalah diterimanya produk dengan baik di pasaran",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Tetap melanjutkan rancangan sesuai konsep dan akan membuatkan produk lain sesuai masukan relasi tersebut",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Terpaksa menolaknya karena tim kami sudah merancang produk\nsesuai penelitian dan pengamatan perkembangan pasar",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-074",
+   "nomor": 74,
+   "kategori": "TKP",
+   "pertanyaan": "Selama masa pandemi Covid-19 ini kantor menerapkan giliran kerja untuk seluruh karyawan. Kebetulan di divisi kami jadwal yang berlaku adalah dua orang masuk kantor dalam setiap harinya. Namun, teman yang satu giliran dengan saya sering tidak hadir sehingga terkadang saya hanya sendirian bekerja di divisi saya. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Tetap bekerja seperti biasa dan membiarkan saja karena itu\nmerupakan tanggung jawabnya sendiri",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta teman saya untuk menepati jadwal kerja yang sudah ditentukan karena banyak pekerjaan yang harus diselesaikan",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Menanyakan alasan ketidakhadirannya dan memintanya untuk berusaha menepati jadwal",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Menghadap atasan dan meminta untuk bertukar jadwal atau pasangan kerja tanpa menjelaskan alasannya",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Menghadap atasan dan meminta untuk bertukar jadwal atau pasangan kerja dengan menjelaskan kondisi tersebut",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-075",
+   "nomor": 75,
+   "kategori": "TKP",
+   "pertanyaan": "Dalam gambaran saya, sebuah tim kerja yang efektif dan efisien dapat terbentuk apabila masing-masing anggota tim secara positif memiliki ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Kemampuan dan kemauan yang sama untuk maju",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Kemampuan dan kemauan yang sama untuk menyelesaikan tugas",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Tanggung jawab yang sama dalam menyelesaikan tugas-tugasnya",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Kesamaan sudut pandang dalam melihat fungsi sebuah tim",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Semangat saling membantu yang kuat untuk meraih tujuan bersama",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-076",
+   "nomor": 76,
+   "kategori": "TKP",
+   "pertanyaan": "Sebagai event organizer kepercayaan dan kepuasan klien adalah hal yang sangat penting untuk kelangsungan usaha saya. Saat tim kami sedang dalam tur di kota yang sangat jauh dari tempat asal kami, anggota tim yang sering berperan sebagai MC mendadak sakit dan tidak mungkin bisa melaksanakan tugasnya. Padahal acara akan dimulai beberapa jam lagi. Yang akan saya lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mencoba menghubungi event\norganizer lain untuk mencari MC pengganti dari lokasi yang dekat dengan tempat acara",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta anggota tim yang lain untuk menggantikan tugasnya sebagai MC acara darurat",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Menghubungi MC lain dari tim kami, dan memintanya untuk menyusul ke tempat kami saat ini",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Berkomunikasi dengan pihak klien untuk mencari keputusan yang terbaik agar acara berjalan maksimal tanpa MC",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Terpaksa mengambil alih tugas sebagai MC supaya acara dapat tetap terselenggara dengan baik",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-077",
+   "nomor": 77,
+   "kategori": "TKP",
+   "pertanyaan": "Di dalam situasi pandemi Covid-19 seperti ini banyak relasi penjualan produk perusahaan yang terkena dampak dan mengalami kesulitan dalam menjual barang serta melakukan pembayaran secara rutin ke perusahaan. Langkah yang akan saya lakukan untuk membantu mereka adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menghentikan suplai produk untuk sementara supaya mereka bisa fokus untuk menjual stok yang sudah ada",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Membebaskan mereka dari kewajiban melakukan pembayaran selama\nbeberapa bulan sampai kondisi penjualan kembali normal",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Memberikan bantuan finansial kepada relasi yang mengalami kesulitan keuangan",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Memberikan mereka potongan harga yang lebih tinggi supaya keuntungan untuk mereka lebih banyak",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Mengizinkan mereka untuk membayar separuh jumlah pembayaran yang harus dilakukan setiap bulannya dan sisanya akan diselesaikan setelah penjualan kembali normal",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-078",
+   "nomor": 78,
+   "kategori": "TKP",
+   "pertanyaan": "Saya memiliki halaman rumah yang cukup luas dengan berbagai macam tanaman, salah satunya adalah pohon mangga yang merupakan buah kesukaan saya. Saya menanam sendiri dan menunggu cukup lama untuk melihat pohon mangga tersebut berbuah. Saat pohon mangga tersebut berbuah lebat dan hampir matang, saya melihat anak-anak tetangga mengambil buah tanpa izin dan menghabiskan cukup banyak bagian dari pohon. Yang saya lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menangkap anak-anak itu dan langsung membawanya ke pihak berwajib",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Menangkap anak-anak itu dan\nmembawanya kepada orang tuanya untuk dinasihati",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Menangkap anak-anak itu dan\nmembawanya kepada orang tuanya untuk meminta ganti rugi",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Menangkap anak-anak itu dan\nmembawanya kepada ketua RT agar bisa diberikan pengarahan",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Menangkap anak-anak itu dan\nmenasihati mereka untuk tidak melakukan perbuatan itu lagi",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-079",
+   "nomor": 79,
+   "kategori": "TKP",
+   "pertanyaan": "Setiap musim panen padi datang, desa kami selalu mengadakan acara pesta panen dimana para warga desa berkumpul dan ikut memanen padi di sawah. Karena harus pergi ke luar kota, pada perayaan tahun ini ayah menyuruh saya untuk datang menggantikannya dalam acara tersebut. Padahal kami bahkan tidak memiliki sawah yang harus dipanen. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menghadiri acara tersebut dengan malas karena biasanya yang datang hanya orang-orang tua",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Akan datang jika ada teman-teman sepermainan saya yang ikut datang juga",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Mendatangi acara sebentar saja karena harus memenuhi permintaan ayah",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Akan datang mengikuti acara karena itu sudah merupakan tradisi di desa kami",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Akan datang mengikuti acara untuk memberikan contoh pada anak muda yang lain",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-080",
+   "nomor": 80,
+   "kategori": "TKP",
+   "pertanyaan": "Setiap hari selalu saja ada para penjual yang menjajakan barang dagangannya secara berkeliling mampir ke rumah saya, dan saya hampir tidak pernah membeli karena memang tidak memerlukannya. Dari kebanyakan penjual tersebut ada seorang penjual jajanan pasar yang rajin menawarkan meskipun saya sering menolaknya. Seperti biasanya, sore ini dia datang kembali dan menawarkan kepada saya jajanan pasar yang dijualnya. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Terpaksa membelinya namun hanya untuk kali ini",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Membeli beberapa jajanan karena merasa kasihan terhadap penjual tersebut",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Membeli beberapa jajanan untuk saya berikan pada penjaga malam",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Membeli beberapa jajanan karena merasa terkesan akan kegigihannya",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Dengan berat hati tetap menolak tawarannya karena saya tidak menyukai jajanan tersebut",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-081",
+   "nomor": 81,
+   "kategori": "TKP",
+   "pertanyaan": "Untuk melestarikan budaya daerah, instansi tempat saya bekerja menganjurkan kepada pegawai untuk menggunakan baju tradisional setempat setiap hari Kamis. Namun saya bukan seseorang yang berasal dari daerah tersebut. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Ikut menggunakan baju tradisional setempat sebagai wujud pengabdian pada daerah ini",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Tetap menggunakan seragam\nsebelumnya karena saya tidak memiliki baju tradisional",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Ikut menggunakan baju tradisional setempat karena hampir seluruh teman kantor melaksanakan anjuran tersebut",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Terpaksa mengenakan baju tradisional karena sudah menjadi ketentuan",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Ikut menggunakan baju tradisional sebagai sebuah kepatuhan sebagai karyawan instansi",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-082",
+   "nomor": 82,
+   "kategori": "TKP",
+   "pertanyaan": "Hari ini pekerjaan di kantor banyak sekali dan saya merasa sangat lelah sehingga ingin cepat pulang. Sesampai di rumah ternyata Ibu sudah menunggu saya dan meminta untuk mengantarnya ke tempat saudara. Yang akan saya lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminta waktu istirahat sebentar sebelum mengantarkan ibu ke tempat saudara",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta ibu untuk membatalkan saja acara ke tempat saudara",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Memanggilkan taksi online untuk ibu, karena saya tidak bisa mengantarnya",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Meminta adik untuk mengantar ibu ke tempat saudara",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Segera mengantar ibu supaya saya bisa segera beristirahat",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-083",
+   "nomor": 83,
+   "kategori": "TKP",
+   "pertanyaan": "Saat sedang makan malam di sebuah restoran dengan keluarga, saya melihat teman sekolah saya datang bersama keluarganya dan harus menunggu di daftar antrean. Malam ini restoran memang sedang penuh, semua meja terisi, ada yang penuh, dan ada yang menyisakan beberapa kursi. Melihat ini yang akan saya lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menyapanya dan menawarinya untuk bergabung bersama di meja kami",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Menyapanya dan berbincang\ndengannya sambil menemaninya menunggu antrian",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Mengambil beberapa kursi kosong ke meja kami, dan memanggilnya untuk bergabung bersama kami",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Mempercepat makan malam supaya meja yang saya tempati bisa segera digunakan oleh teman saya tersebut",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Menyapanya dan berbincang dengannya sambil menunggu pesanan saya datang",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-084",
+   "nomor": 84,
+   "kategori": "TKP",
+   "pertanyaan": "Tiga hari lagi saya ditugaskan kantor untuk mengikuti kirab budaya yang diadakan untuk memperingati hari ulang tahun kota kami. Setelah melakukan pertemuan dengan perwakilan dari instansi dan perusahaan lain, saya mendapatkan bagian untuk mengenakan pakaian adat daerah yang kebetulan tidak saya miliki.\nSaya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menanyakan kepada teman sekantor barangkali ada yang memiliki pakaian adat tersebut",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Berusaha mencari pinjaman pakaian adat ke tempat penyewaan pakaian tradisional",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta untuk bertukar pakaian dengan perwakilan dari instansi lain",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Akan mengenakan pakaian tradisional lain yang sudah saya miliki",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Berusaha untuk membuat pakaian adat daerah tersebut",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-085",
+   "nomor": 85,
+   "kategori": "TKP",
+   "pertanyaan": "Anda bekerja sebagai customer service di sebuah kantor yang bergerak di bidang pelayanan perizinan. Suatu hari datang seseorang yang memberikan komplain terkait lambatnya respons yang diberikan saat melakukan proses perizinan melalui aplikasi online. Yang akan Anda lakukan adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Berusaha segera menindaklanjuti ajuan proses perizinan yang dilakukan melalui aplikasi online",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta maaf dan memintanya untuk melakukan proses perizinan melalui cara manual",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Mencatat proses perizinan yang dimaksud dan meminta bagian pelayanan untuk segera menyelesaikannya",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Mencatat keluhan tersebut dan melaporkannya untuk dilakukan perbaikan dalam pelayanan melalui aplikasi online",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Meneruskan keluhan tersebut ke bagian pelayanan melalui aplikasi online untuk segera diselesaikan",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-086",
+   "nomor": 86,
+   "kategori": "TKP",
+   "pertanyaan": "Anda sudah lama bekerja di bagian penerimaan berkas dan tiba-tiba dipindah ke bagian pengelolaan data dimana semua pekerjaan harus dilakukan dengan menggunakan komputer. Padahal Anda belum pernah sekalipun bekerja menggunakan komputer. Yang akan Anda lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menerima pekerjaan tersebut dan meminta teman untuk membantu pekerjaan saya",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta atasan untuk memper-timbangkan ulang keputusan tersebut karena merasa ragu dan takut tidak bisa beradaptasi dengan pekerjaan tersebut",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Menerima pekerjaan tersebut dan meminta pegawai senior untuk mengajari saya sambil bekerja",
+     "skor": 4
+    },
+    {
+     "kode": "D",
+     "teks": "Menerima pekerjaan tersebut dan mulai belajar cara penggunaan komputer untuk pengelolaan data",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Meminta pindah bagian karena takut tidak bisa maksimal dalam melaksanakan pekerjaan tersebut",
+     "skor": 1
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-087",
+   "nomor": 87,
+   "kategori": "TKP",
+   "pertanyaan": "Karena pandemi Covid-19, kantor tempat saya bekerja memutuskan untuk meminta seluruh karyawan bekerja dari rumah sampai waktu yang tidak ditentukan, dan meminta karyawan untuk mengirimkan progres pekerjaan melalui email setiap sore. Sementara saya sedikit mengalami kesulitan untuk bekerja di rumah karena gangguan anak-anak dan baru bisa mulai bekerja dengan tenang saat malam hari.\nSaya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Memutuskan tetap berangkat masuk kantor dan bekerja di kantor untuk bisa memenuhi deadline pengiriman progres pekerjaan",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta kebijakan dari atasan untuk dapat mengirimkan progres pekerjaan di malam hari",
+     "skor": 3
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta istri saya untuk mengurus anak-anak supaya saya bisa fokus dalam bekerja dan dapat memenuhi deadline pengiriman progres tugas",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Membuat rekap progres pekerjaan dalam beberapa hari sekali dan mengirimkannya saat saya luang di siang hari",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Mengirimkan laporan progres\npekerjaan hari ini berdasarkan pekerjaan yang telah saya selesaikan pada malam sebelumnya",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-088",
+   "nomor": 88,
+   "kategori": "TKP",
+   "pertanyaan": "Dampak positif dari sosial media yang saya dapatkan dan paling saya senangi selama saya menggunakannya adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Dapat membangun komunikasi dengan teman-teman lama yang sudah terpisah jauh",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Selalu mendapatkan informasi terbaru yang sedang terjadi di Indonesia maupun belahan dunia lain",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Dapat menggunakannya untuk\nmendapatkan ilmu baru dan\nmengembangkan kemampuan diri saya",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Dapat menggunakannya sebagai sarana untuk mendapatkan penghasilan tambahan",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Dapat menggunakannya untuk mengisi waktu luang dengan mencari informasi terkait hal-hal yang menjadi kesenangan saya",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-089",
+   "nomor": 89,
+   "kategori": "TKP",
+   "pertanyaan": "Hari ini seharusnya Anda dijadwalkan untuk melakukan presentasi di hadapan perwakilan relasi baru. Namun, ternyata perwakilan relasi tersebut berhalangan hadir karena harus mengurus Saudaranya yang mengalami musibah. Padahal keputusan untuk kerja sama harus segera ditetapkan. Yang akan Anda lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Membuat video presentasi dan mengirimkan kepadanya melalui email supaya dapat dilihat saat dia sudah luang",
+     "skor": 5
+    },
+    {
+     "kode": "B",
+     "teks": "Terpaksa mendatanginya dan meminta untuk melakukan presentasi karena waktu yang sudah mepet",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Menghubunginya melalui video call dan akan melakukan presentasi secara cepat mengenai kerja sama tersebut",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Melaporkan keadaan tersebut\nkepada atasan dan meminta supaya penetapan keputusan kerja sama bisa ditunda",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Akan berkomunikasi secara intens melalui layanan messenger untuk membahas kerjasama tersebut di sela kegiatannya mengurus Saudaranya",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-090",
+   "nomor": 90,
+   "kategori": "TKP",
+   "pertanyaan": "A t a s a n  m e m i n t a  A n d a  u n t u k mendokumentasikan kegiatan kantor dalam bentuk video yang menarik dan kekinian. Namun Anda tidak memiliki pengalaman sama sekali dalam hal membuat dan mengedit video. Yang Anda lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menyarankan atasan untuk menunjuk teman lain yang lebih berpengalaman dalam membuat video serupa",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Mempekerjakan orang yang profesional untuk mengerjakan tugas tersebut supaya hasilnya lebih maksimal",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta bantuan tenaga profesional untuk mendampingi dan membantu saya dalam mengerjakan pekerjaan tersebut",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Meminta teman kantor yang lebih berpengalaman untuk mengerjakan tugas tersebut dan akan memberinya imbalan yang sesuai",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Akan mengerjakan tugas tersebut dengan seluruh kemampuan saya meskipun hasilnya nanti tidak sesuai yang diharapkan",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-091",
+   "nomor": 91,
+   "kategori": "TKP",
+   "pertanyaan": "Saya bekerja sebagai seorang Kepala Desa di sebuah desa kecil dengan sebagian besar penduduk bermata pencaharian sebagai petani. Saat ini Pemerintah Daerah mewajibkan update data kependudukan dilakukan melalui aplikasi yang dikelola oleh Ketua RT secara langsung. Sementara sebagian Ketua RT di desa saya masih awam dengan aplikasi tersebut. Yang akan saya lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminta para Ketua RT untuk\nmelakukan update data kependudukan secara manual dan kemudian akan dimasukkan ke aplikasi oleh perangkat desa",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta kepada perangkat desa untuk melakukan pendampingan terhadap Ketua RT saat melakukan update data kependudukan",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Meminta bantuan dari Pemerintah Daerah untuk memberikan sosialisasi dan pelatihan penggunaan aplikasi kepada seluruh Ketua RT",
+     "skor": 3
+    },
+    {
+     "kode": "D",
+     "teks": "Meminta seorang perangkat desa yang ahli IT untuk melakukan pekerjaan tersebut menggantikan tugas Ketua RT",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Mengagendakan untuk kegiatan sosialisasi dan pelatihan penggunaan aplikasi dengan menghadirkan narasumber dari Pemerintah Daerah",
+     "skor": 5
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-092",
+   "nomor": 92,
+   "kategori": "TKP",
+   "pertanyaan": "Tim kami adalah juara bertahan sebuah turnamen sepak bola bergengsi di kota kami. Menghadapi turnamen tersebut tahun ini pelatih meminta seluruh tim berlatih lebih keras, salah satunya adalah dengan mengadakan training camp yang dilaksanakan pada hari Sabtu dan Minggu, hari dimana biasanya saya menghabiskan waktu bersama keluarga. Melihat kondisi ini saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengusulkan untuk berlatih seperti biasa dulu karena tim kami sudah sangat solid dan memiliki peluang besar untuk kembali meraih gelar juara",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta izin untuk tidak mengikuti training camp karena harus bersama keluarga, namun menambah jam latihan sendiri di rumah",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Mengikuti training camp karena ini penting untuk meningkatkan kerja sama tim menjadi lebih baik lagi",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Mengikuti training camp karena saya yakin tim lain juga berkembang sehingga persaingan meraih gelar juara pasti tidak mudah",
+     "skor": 4
+    },
+    {
+     "kode": "E",
+     "teks": "Meminta izin untuk mengikuti training camp sehari saja karena harus membagi waktu dengan keluarga",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-093",
+   "nomor": 93,
+   "kategori": "TKP",
+   "pertanyaan": "Karena bangun kesiangan saya terlambat masuk kantor, ini menjadi pertama kalinya buat saya karena selama ini saya tidak pernah terlambat. Ketika memasuki ruangan, atasan memarahi saya karena keterlambatan tersebut. Padahal saya hanya terlambat lima menit saja. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menerima saja dan menganggap itu menjadi nasib buruk saya hari ini",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Merasa sedih karena atasan tidak pernah menganggap kedisiplinan saya selama ini",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Merasa terpukul dan menjadi malas untuk bekerja hari ini",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Menerima saja karena kenyataannya saya memang terlambat hari ini",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Menerima saja mungkin atasan sedang memiliki banyak masalah sehingga mudah marah hari ini",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-094",
+   "nomor": 94,
+   "kategori": "TKP",
+   "pertanyaan": "Karena harus menghadiri sebuah acara penting, pimpinan perusahaan tidak dapat hadir dalam rapat rutin antardivisi bulan ini. Sehari sebelum rapat antardivisi pemimpin mengatakan bahwa beliau tidak bisa diganggu dan menunjuk saya untuk mewakili serta menggantikannya memimpin rapat tersebut. Dalam sebuah sesi rapat, ada beberapa divisi yang memberikan usulan berkaitan dengan program divisi bulan berikutnya. Yang akan saya lakukan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Mengambil keputusan terhadap usulan-usulan tersebut sesuai dengan kebiasaan pimpinan",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Mengambil keputusan terhadap usulan-usulan pada saat rapat namun tetap memungkinkan adanya revisi dari pimpinan",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "M e n g h u b u n g i  a t a s a n  u n t u k menyampaikan usulan-usulan tersebut agar bisa diputuskan melalui telepon",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Mengambil keputusan terhadap usulan-usulan tersebut sesuai dengan kebijakan perusahaan",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Menampung usulan-usulan tersebut dan akan mengumumkan keputusan setelah meminta pertimbangan pimpinan",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-095",
+   "nomor": 95,
+   "kategori": "TKP",
+   "pertanyaan": "Saya baru ingat mendapatkan pesanan kue kering dalam jumlah yang cukup banyak. Padahal waktu pengambilan kue tinggal dua hari lagi dan bahan-bahan kue yang ada di rumah terlihat kurang. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Membatalkan pesanan tersebut dan memberikan ganti rugi yang sepadan kepada pemesan",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Meminta bantuan dari pembuat kue lain untuk bisa memenuhi pesanan tersebut tepat waktu",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Melengkapi bahan-bahan dan\nmemfokuskan karyawan untuk\nberusaha memenuhi pesanan tersebut",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Membuat dengan bahan tersisa dan membeli kekurangan kue dari saudara yang juga seorang pembuat kue",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Memberikan kue dengan kualitas terbaik, walaupun jumlahnya mungkin tidak sesuai dengan pesanan",
+     "skor": 2
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-096",
+   "nomor": 96,
+   "kategori": "TKP",
+   "pertanyaan": "Sebagai seorang pimpinan, saya senang memberikan penghargaan kepada anak buah saya yang memiliki prestasi baik. Prestasi ini selain ditentukan oleh kinerja harian, juga ditentukan oleh integritas yang dimilikinya. Parameter utama integritas yang saya gunakan untuk menilai mereka adalah ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Kemampuannya bekerja keras\ndalam melaksanakan tiap tugas yang diberikan",
+     "skor": 2
+    },
+    {
+     "kode": "B",
+     "teks": "Perilakunya yang selalu berusaha untuk jujur dalam melakukan\npekerjaan apa pun",
+     "skor": 5
+    },
+    {
+     "kode": "C",
+     "teks": "Sikap pantang menyerah yang dimiliki saat menghadapi suatu hambatan dalam pekerjaan",
+     "skor": 1
+    },
+    {
+     "kode": "D",
+     "teks": "Keberaniannya dalam mengemukakan pendapat untuk kemajuan perusahaan",
+     "skor": 3
+    },
+    {
+     "kode": "E",
+     "teks": "Kedisiplinannya dalam melaksakan pekerjaan sesuai dengan peraturan yang ada",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-097",
+   "nomor": 97,
+   "kategori": "TKP",
+   "pertanyaan": "Hari ini seorang rekan sekantor melangsungkan pernikahan, namun pimpinan hanya mengizinkan kami menghadiri acara setelah jam kantor selesai. Beberapa teman mengajak saya untuk membolos sebentar pada pagi hari demi menghadiri upacara akad nikah yang sangat sakral. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menolak ajakan mereka dan akan menggunakan waktu istirahat jam makan siang untuk menengok upacara pernikahan",
+     "skor": 4
+    },
+    {
+     "kode": "B",
+     "teks": "Mengikuti ajakan teman-teman karena ini merupakan momen yang hanya berlangsung sekali seumur hidup",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Menolak ajakan mereka dan akan langsung menyusul menuju acara pernikahan begitu jam kantor selesai",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Mengikuti ajakan teman-teman sebagai bentuk solidaritas antarsesama karyawan",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Menolak ajakan mereka dan akan melaporkan mereka yang membolos kepada atasan",
+     "skor": 3
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-098",
+   "nomor": 98,
+   "kategori": "TKP",
+   "pertanyaan": "Pimpinan instansi meminta saya untuk mengirimkan laporan kegiatan ke ibukota provinsi yang berjarak cukup jauh dari kota kami, sementara saya mendengar ada teman dari divisi lain yang akan bepergian ke kota yang sama untuk mengikuti rapat rutin. Saya akan ….",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meminta izin kepada atasan untuk menitipkan laporan kepada teman dari divisi lain tersebut",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Untuk menghemat anggaran akan menitipkan laporan kepada teman dari divisi lain tersebut",
+     "skor": 2
+    },
+    {
+     "kode": "C",
+     "teks": "Berangkat mengantarkan laporan bersama dengan teman dari divisi lain tersebut karena memiliki tujuan yang sama",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Menitipkan laporan kepada teman dari divisi lain tersebut dan akan memberinya tambahan uang saku sebagai ucapan terima kasih",
+     "skor": 1
+    },
+    {
+     "kode": "E",
+     "teks": "Menanyakan kepada atasan apakah laporan bisa dititipkan melalui orang lain atau tidak",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-099",
+   "nomor": 99,
+   "kategori": "TKP",
+   "pertanyaan": "Seorang pelanggan datang dan menga-jukan komplain saat saya sedang sibuk mengerjakan pekerjaan saya. Yang saya lakukan adalah ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Menyarankan pelanggan tersebut untuk mengajukan permasalahannya ke teman saya",
+     "skor": 3
+    },
+    {
+     "kode": "B",
+     "teks": "Menolak melayani karena sedang mengerjakan pekerjaan",
+     "skor": 1
+    },
+    {
+     "kode": "C",
+     "teks": "Menghentikan pekerjaan dan melayani pelanggan tersebut terlebih dahulu",
+     "skor": 5
+    },
+    {
+     "kode": "D",
+     "teks": "Tetap mengerjakan pekerjaan sambil mendengarkan permasalahan pelanggan",
+     "skor": 2
+    },
+    {
+     "kode": "E",
+     "teks": "Meminta bantuan teman untuk\nmengerjakan pekerjaan saya karena saya harus melayani pelanggan",
+     "skor": 4
+    }
+   ]
+  },
+  {
+   "id": "prediksi-03-100",
+   "nomor": 100,
+   "kategori": "TKP",
+   "pertanyaan": "Saat pergantian jam kerja, rekan kerja saya belum datang. Sementara masih ada beberapa orang yang harus dilayani. Saya akan ....",
+   "opsi": [
+    {
+     "kode": "A",
+     "teks": "Meninggalkan pekerjaan karena jam kerja saya sudah habis",
+     "skor": 1
+    },
+    {
+     "kode": "B",
+     "teks": "Melayani dengan sebal",
+     "skor": 4
+    },
+    {
+     "kode": "C",
+     "teks": "Memintanya untuk menunggu teman saya melanjutkan pelayanan",
+     "skor": 2
+    },
+    {
+     "kode": "D",
+     "teks": "Tetap melanjutkan pelayanan sambil menunggu teman saya datang",
+     "skor": 5
+    },
+    {
+     "kode": "E",
+     "teks": "Berkonsultasi dengan atasan apa yang harus saya lakukan",
+     "skor": 3
+    }
+   ]
+  }
+ ]
+}
