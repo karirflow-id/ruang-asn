@@ -53,12 +53,12 @@ describe("Halaman RUANG ASN", () => {
     expect((await screen.findAllByText(/bukan bagian dari BKN atau instansi pemerintah/)).length).toBeGreaterThan(0);
   });
 
-  it("menampilkan katalog Tryout 1–6 lalu Prediksi 1–8", async () => {
+  it("menampilkan sembilan Try Out lalu lima Prediksi SKD", async () => {
     await buka("/simulasi");
-    expect(await screen.findByRole("heading", { name: "TRYOUT SKD" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "TRY OUT" })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "PREDIKSI SKD" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Tryout 6" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Prediksi 8" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Try Out 9" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Prediksi SKD 5" })).toBeInTheDocument();
     expect(screen.getAllByRole("link", { name: "Lihat Petunjuk" })).toHaveLength(14);
     expect(screen.getAllByText("Belum dikerjakan")).toHaveLength(14);
     expect(screen.queryByText("Belum tersedia")).toBeNull();
@@ -76,13 +76,15 @@ describe("Halaman RUANG ASN", () => {
     expect(screen.getAllByText("Sudah dikerjakan")).toHaveLength(1);
     expect(screen.getAllByText("Sedang dikerjakan")).toHaveLength(1);
     expect(screen.getAllByText("Belum dikerjakan")).toHaveLength(12);
-    expect(document.querySelector('[data-status="selesai"]')).toHaveTextContent("Tryout 2");
-    expect(document.querySelector('[data-status="berjalan"]')).toHaveTextContent("Prediksi 3");
+    expect(document.querySelector('[data-status="selesai"]')).toHaveTextContent("Prediksi SKD 2");
+    expect(document.querySelector(".history-list")).toHaveTextContent("Prediksi SKD 2");
+    expect(bacaRiwayat()[0]?.namaPaket).toBe("Tryout 2");
+    expect(document.querySelector('[data-status="berjalan"]')).toHaveTextContent("Try Out 4");
   });
 
   it("menampilkan petunjuk paket dan mengizinkan ujian dimulai setelah bank soal dimuat", async () => {
     await buka("/simulasi/tryout-01");
-    expect(await screen.findByRole("heading", { name: "Tryout 1" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Prediksi SKD 1" })).toBeInTheDocument();
     expect(screen.getByText(/110 soal \(TWK 30 · TIU 35 · TKP 45\) dalam satu sesi selama 100 menit/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Mulai Ujian/ })).toBeInTheDocument();
   });

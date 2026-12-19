@@ -29,7 +29,7 @@ Folder `dist-static` berisi HTML, CSS, JavaScript, dan ikon. Unggah isi folder i
 
 ## Bank soal
 
-Katalog berisi 14 paket dengan ID internal bank soal: `tryout-01` … `tryout-03` dan `prediksi-01` … `prediksi-02` (110 soal, 100 menit, TWK 30 / TIU 35 / TKP 45), serta `tryout-04` … `tryout-06` dan `prediksi-03` … `prediksi-08` (100 soal, 90 menit, TWK 30 / TIU 35 / TKP 35).
+Katalog berisi **9 Try Out (100 soal/90 menit)** dan **5 Prediksi SKD (110 soal/100 menit)**. Nama dan nomor tampilan baru dipakai di katalog, petunjuk, ujian, hasil, serta riwayat. ID internal tidak berubah agar sesi dan hasil lama tetap terbaca. Urutan dalam kelompok mengikuti urutan sumber (Tryout asal dahulu, lalu Prediksi asal). ID internal bank soal: `tryout-01` … `tryout-03` dan `prediksi-01` … `prediksi-02` (110 soal, 100 menit, TWK 30 / TIU 35 / TKP 45), serta `tryout-04` … `tryout-06` dan `prediksi-03` … `prediksi-08` (100 soal, 90 menit, TWK 30 / TIU 35 / TKP 35).
 
 Berkas `src/data/paket/<id>.json` dan gambar `public/soal/*.png` dihasilkan oleh adapter dari folder hasil ekstrak ZIP bank soal (berisi `manifest.json`, `packages/`, `images/`). Jangan menyunting berkas itu dengan tangan; untuk memperbarui bank soal, jalankan ulang adapternya:
 

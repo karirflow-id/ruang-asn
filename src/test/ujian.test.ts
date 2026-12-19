@@ -57,16 +57,18 @@ describe("Waktu ujian", () => {
 });
 
 describe("Paket tryout", () => {
-  it("menyediakan enam Tryout lalu delapan Prediksi dengan format yang dikonfirmasi", () => {
-    expect(grupPaket.map((grup) => [grup.id, grup.paket.length])).toEqual([["tryout", 6], ["prediksi", 8]]);
+  it("mengelompokkan 100 soal sebagai Try Out dan 110 soal sebagai Prediksi SKD tanpa mengganti ID sumber", () => {
+    expect(grupPaket.map((grup) => [grup.id, grup.paket.length])).toEqual([["tryout", 9], ["prediksi", 5]]);
     expect(daftarPaket.map((paket) => paket.nama)).toEqual([
-      "Tryout 1", "Tryout 2", "Tryout 3", "Tryout 4", "Tryout 5", "Tryout 6",
-      "Prediksi 1", "Prediksi 2", "Prediksi 3", "Prediksi 4", "Prediksi 5", "Prediksi 6", "Prediksi 7", "Prediksi 8",
+      ...Array.from({ length: 9 }, (_, i) => `Try Out ${i + 1}`),
+      ...Array.from({ length: 5 }, (_, i) => `Prediksi SKD ${i + 1}`),
     ]);
     expect(daftarPaket.map((paket) => paket.id)).toEqual([
-      "tryout-01", "tryout-02", "tryout-03", "tryout-04", "tryout-05", "tryout-06",
-      "prediksi-01", "prediksi-02", "prediksi-03", "prediksi-04", "prediksi-05", "prediksi-06", "prediksi-07", "prediksi-08",
+      "tryout-04", "tryout-05", "tryout-06", "prediksi-03", "prediksi-04", "prediksi-05", "prediksi-06", "prediksi-07", "prediksi-08",
+      "tryout-01", "tryout-02", "tryout-03", "prediksi-01", "prediksi-02",
     ]);
+    for (const paket of grupPaket[0].paket) expect(paket).toMatchObject({ jumlahSoal: 100, durasiMenit: 90 });
+    for (const paket of grupPaket[1].paket) expect(paket).toMatchObject({ jumlahSoal: 110, durasiMenit: 100 });
   });
 
   it.each([

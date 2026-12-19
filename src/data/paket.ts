@@ -27,21 +27,25 @@ function buatKelompok(jenis: "Tryout" | "Prediksi", jumlah: number): Paket[] {
   });
 }
 
-const tryout = buatKelompok("Tryout", 6);
-const prediksiSkd = buatKelompok("Prediksi", 8);
+// ID sumber tetap: mengganti nama tampilan tidak memutus sesi, hasil, atau gambar.
+const paketSumber = [...buatKelompok("Tryout", 6), ...buatKelompok("Prediksi", 8)];
+const tryout = paketSumber.filter((paket) => paket.jumlahSoal === 100)
+  .map((paket, index) => ({ ...paket, nama: `Try Out ${index + 1}` }));
+const prediksiSkd = paketSumber.filter((paket) => paket.jumlahSoal === 110)
+  .map((paket, index) => ({ ...paket, nama: `Prediksi SKD ${index + 1}` }));
 
-/** Urutan katalog: seluruh Tryout lebih dahulu, kemudian seluruh Prediksi. */
+/** Try Out 100 soal lebih dahulu, kemudian Prediksi SKD 110 soal. */
 export const grupPaket = [
   {
     id: "tryout",
-    nama: "TRYOUT SKD",
-    deskripsi: "Enam paket latihan SKD terpadu untuk membiasakan diri dengan alur dan waktu ujian.",
+    nama: "TRY OUT",
+    deskripsi: "Sembilan paket latihan: 100 soal dalam 90 menit, dengan TWK, TIU, dan TKP dalam satu sesi.",
     paket: tryout,
   },
   {
     id: "prediksi",
     nama: "PREDIKSI SKD",
-    deskripsi: "Delapan paket prediksi dengan TWK, TIU, dan TKP yang tetap dikerjakan dalam satu sesi.",
+    deskripsi: "Lima paket prediksi: 110 soal dalam 100 menit, dengan TWK, TIU, dan TKP dalam satu sesi.",
     paket: prediksiSkd,
   },
 ] as const;

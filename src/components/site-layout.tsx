@@ -15,11 +15,7 @@ const navItems = [
 export function BrandMark() {
   return (
     <span className="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M6 20V11a6 6 0 0 1 12 0v9" />
-        <path d="M3.5 20h17" />
-        <path d="M12 20v-6" />
-      </svg>
+      <img src={`${import.meta.env.BASE_URL}favicon.png`} width="64" height="64" alt="" />
     </span>
   );
 }

@@ -147,7 +147,7 @@ export function SimulasiPage() {
                 {riwayat.map((entri) => (
                   <li key={entri.id}>
                     <div>
-                      <strong>{entri.namaPaket}</strong>
+                      <strong>{cariPaket(entri.paketId)?.nama ?? entri.namaPaket}</strong>
                       <span>{tanggal(entri.selesai)}</span>
                     </div>
                     <span className="history-score">{entri.hasil.total} <small>/ {entri.hasil.maksimal}</small></span>
